@@ -1054,6 +1054,17 @@
         "imageUrls": []
       },
       "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j5",
+      "title": "Reel J5 Pilote en 100 jours « Lent dedans, vite dehors » (GO de Romain 02/12 17 h 55 : « Oui, publie »)",
+      "publishAt": "2026-12-02T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "Tu pousses trop fort à l’entrée. Lent dedans, vite dehors.\n\nJour 5 de Pilote en 100 jours. On croit gagner du temps en freinant plus tard : un dixième gagné au freinage, trois ou quatre perdus en sortie. Freine plus tôt, sors plus vite.\n\nTourné sur le stand AdvanIDe à Trustech.\n\nEnvoie ça à quelqu’un qui freine toujours plus tard.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-02-pilote-100-jours-j5/j5-lent-dedans-vite-dehors.mp4",
+        "thumbOffset": 1000
+      }
     }
   ]
 }
