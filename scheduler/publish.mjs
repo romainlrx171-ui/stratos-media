@@ -7,6 +7,7 @@
 // de la page (Saint-Germain-en-Laye) sauf "instagram.locationId": null.
 // Texte alternatif optionnel : instagram.altText (image seule) ou instagram.altTexts[] (carrousel).
 // Carrousel avec vidéos : instagram.carouselItems[] (voir createContainer) ; Facebook garde imageUrls.
+// Texte Facebook différent (ex. lien cliquable au lieu de « lien en bio ») : instagram.facebookCaption (sinon la légende Instagram).
 import fs from "node:fs";
 import { execSync } from "node:child_process";
 
@@ -92,7 +93,8 @@ async function createContainer(ig) {
 }
 
 // Même contenu sur la page Facebook : reel → Reel Facebook, image(s) → post photo.
-async function publishFacebook(ig) {
+async function publishFacebook(insta) {
+  const ig = { ...insta, caption: insta.facebookCaption || insta.caption };
   if (ig.videoUrl) {
     const { video_id, upload_url } = await api("POST", `${PAGE}/video_reels`, { upload_phase: "start" });
     const up = await fetch(upload_url, { method: "POST", headers: { Authorization: `OAuth ${TOKEN}`, file_url: ig.videoUrl } });

@@ -988,6 +988,72 @@
         "id": "1173825802045331",
         "publishedAt": "2026-11-28T11:19:35.386Z"
       }
+    },
+    {
+      "id": "post-championnat-junior-imola-0912",
+      "title": "Post annonce Championnat Junior · Imola · mer. 9/12 (version A) — demande de Romain 02/12 (« Announce course junior » + « Story race night »)",
+      "publishAt": "2026-12-03T12:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "imageUrls": [
+          "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-03/championnat-junior-imola/post-4x5.jpg"
+        ],
+        "caption": "Imola. Mercredi 9 décembre. Une grille de jeunes pilotes et un classement à la fin.\n\nC'est la manche de décembre du Championnat Junior, en GT3. De 14 h à 17 h : tu découvres le circuit, tu apprends à le lire virage par virage, encadré par un coach, puis tu te bats pour de vrai : départ, relais, podium.\n\nOn roule en équipage de deux, en relais. Tu viens avec un ami, ou on te trouve un coéquipier sur place. Aucune expérience nécessaire : personne n'avait jamais roulé à Imola avant d'y rouler.\n\nParents : vous le déposez, pas besoin de rester. Tout est expliqué sur la page.\n\n10-17 ans. 45 € le pilote, inscriptions jusqu'au mardi 8 décembre à midi. Lien en bio.\n\n#simracing #pilotage #championnatjunior #saintgermainenlaye #imola",
+        "facebookCaption": "Imola. Mercredi 9 décembre. Une grille de jeunes pilotes et un classement à la fin.\n\nC'est la manche de décembre du Championnat Junior, en GT3 : https://www.stratos-academie.com/course-junior\n\nDe 14 h à 17 h, à Saint-Germain-en-Laye. Tu découvres le circuit, tu apprends à le lire virage par virage, encadré par un coach, puis tu te bats pour de vrai : départ, relais, podium.\n\nOn roule en équipage de deux, en relais. Tu viens avec un ami, ou on te trouve un coéquipier sur place. Aucune expérience nécessaire.\n\nParents : vous le déposez, pas besoin de rester. 10-17 ans.\n\n45 € le pilote, inscriptions jusqu'au mardi 8 décembre à midi.",
+        "altText": "Un jeune pilote de dos, mains sur le volant d'un simulateur. Texte : Championnat Junior, Imola, mercredi 9 décembre, 14 h à 17 h, Saint-Germain-en-Laye."
+      }
+    },
+    {
+      "id": "story-junior-0312-1",
+      "title": "Story Championnat Junior 1/3 annonce Imola 9/12 — demande de Romain 02/12 (« Announce course junior » + « Story race night »)",
+      "publishAt": "2026-12-03T13:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "story": true,
+        "caption": "[story story-junior-0312-1] Story Championnat Junior 1/3 annonce Imola 9/12",
+        "imageUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-03/championnat-junior-imola/story-1-annonce-9x16.jpg",
+        "imageUrls": []
+      },
+      "facebook": false
+    },
+    {
+      "id": "story-junior-0312-2",
+      "title": "Story Championnat Junior 2/3 comment ça se passe — demande de Romain 02/12 (« Announce course junior » + « Story race night »)",
+      "publishAt": "2026-12-03T13:01:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "story": true,
+        "caption": "[story story-junior-0312-2] Story Championnat Junior 2/3 comment ça se passe",
+        "imageUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-03/championnat-junior-imola/story-2-format-9x16.jpg",
+        "imageUrls": []
+      },
+      "facebook": false
+    },
+    {
+      "id": "story-junior-0312-3",
+      "title": "Story Championnat Junior 3/3 inscription — demande de Romain 02/12 (« Announce course junior » + « Story race night »)",
+      "publishAt": "2026-12-03T13:02:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "story": true,
+        "caption": "[story story-junior-0312-3] Story Championnat Junior 3/3 inscription",
+        "imageUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-03/championnat-junior-imola/story-3-inscription-9x16.jpg",
+        "imageUrls": []
+      },
+      "facebook": false
+    },
+    {
+      "id": "story-race-night-0312",
+      "title": "Story correctrice Race Night jeudi 17 décembre — demande de Romain 02/12 (« Announce course junior » + « Story race night »)",
+      "publishAt": "2026-12-03T13:03:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "story": true,
+        "caption": "[story story-race-night-0312] Story correctrice Race Night jeudi 17 décembre",
+        "imageUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-03/story-race-night/story-race-night-17-12-9x16.jpg",
+        "imageUrls": []
+      },
+      "facebook": false
     }
   ]
 }
