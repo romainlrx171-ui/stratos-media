@@ -1063,14 +1063,17 @@
       "id": "story-race-night-0312",
       "title": "Story correctrice Race Night jeudi 17 décembre — demande de Romain 02/12 (« Announce course junior » + « Story race night »)",
       "publishAt": "2026-12-03T13:03:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "story": true,
         "caption": "[story story-race-night-0312] Story correctrice Race Night jeudi 17 décembre",
         "imageUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-03/story-race-night/story-race-night-17-12-9x16.jpg",
         "imageUrls": []
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18081626414427765",
+      "permalink": "https://www.instagram.com/stories/stratos.academie/4044102042557675534",
+      "publishedAt": "2026-12-03T16:16:03.185Z"
     },
     {
       "id": "pilote-100-jours-j5",
