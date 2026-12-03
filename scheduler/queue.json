@@ -1047,14 +1047,17 @@
       "id": "story-junior-0312-3",
       "title": "Story Championnat Junior 3/3 inscription — demande de Romain 02/12 (« Announce course junior » + « Story race night »)",
       "publishAt": "2026-12-03T13:02:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "story": true,
         "caption": "[story story-junior-0312-3] Story Championnat Junior 3/3 inscription",
         "imageUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-03/championnat-junior-imola/story-3-inscription-9x16.jpg",
         "imageUrls": []
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "17968762875228802",
+      "permalink": "https://www.instagram.com/stories/stratos.academie/4044079347673198318",
+      "publishedAt": "2026-12-03T15:30:59.544Z"
     },
     {
       "id": "story-race-night-0312",
