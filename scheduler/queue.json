@@ -1031,14 +1031,17 @@
       "id": "story-junior-0312-2",
       "title": "Story Championnat Junior 2/3 comment ça se passe — demande de Romain 02/12 (« Announce course junior » + « Story race night »)",
       "publishAt": "2026-12-03T13:01:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "story": true,
         "caption": "[story story-junior-0312-2] Story Championnat Junior 2/3 comment ça se passe",
         "imageUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-03/championnat-junior-imola/story-2-format-9x16.jpg",
         "imageUrls": []
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18098829845163900",
+      "permalink": "https://www.instagram.com/stories/stratos.academie/4044056656866178204",
+      "publishedAt": "2026-12-03T14:45:54.985Z"
     },
     {
       "id": "story-junior-0312-3",
