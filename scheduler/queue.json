@@ -1093,6 +1093,54 @@
         "id": "1878793409792753",
         "publishedAt": "2026-12-02T17:02:09.961Z"
       }
+    },
+    {
+      "id": "freine-comme-un-pro-adelaide",
+      "title": "Reel « Tu freines comme un pro ? » 1/4 : Adélaïde (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok »)",
+      "publishAt": "2026-12-05T18:00:00+01:00",
+      "status": "scheduled",
+      "facebook": false,
+      "instagram": {
+        "caption": "Adélaïde, 220 km/h. Reste appuyé sur l'écran pile là où tu freinerais. Le chrono part quand Romain freine. Fais une capture et poste ton temps en commentaire 👇\n\n#simracing #pilotage #freinage #magnycours #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-04-freine-comme-un-pro/01-freine-adelaide.mp4",
+        "thumbOffset": 1000
+      }
+    },
+    {
+      "id": "freine-comme-un-pro-180",
+      "title": "Reel « Tu freines comme un pro ? » 2/4 : 180° (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok »)",
+      "publishAt": "2026-12-07T18:00:00+01:00",
+      "status": "scheduled",
+      "facebook": false,
+      "instagram": {
+        "caption": "Le 180° de Magny-Cours. Tu freines où ? Mets pause, capture, et dis-nous ton temps. Le plus proche de 0,000 gagne notre respect.\n\n#simracing #pilotage #freinage #magnycours #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-04-freine-comme-un-pro/02-freine-180.mp4",
+        "thumbOffset": 1000
+      }
+    },
+    {
+      "id": "freine-comme-un-pro-chateau",
+      "title": "Reel « Tu freines comme un pro ? » 3/4 : Château d'Eau (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok »)",
+      "publishAt": "2026-12-09T18:00:00+01:00",
+      "status": "scheduled",
+      "facebook": false,
+      "instagram": {
+        "caption": "Château d'Eau. Un pilote ELMS freine pile là. Et toi ? Pause, capture, commentaire.\n\n#simracing #pilotage #freinage #magnycours #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-04-freine-comme-un-pro/03-freine-chateau.mp4",
+        "thumbOffset": 1000
+      }
+    },
+    {
+      "id": "freine-comme-un-pro-lycee",
+      "title": "Reel « Tu freines comme un pro ? » 4/4 : Lycée (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok »)",
+      "publishAt": "2026-12-11T18:00:00+01:00",
+      "status": "scheduled",
+      "facebook": false,
+      "instagram": {
+        "caption": "Dernier freinage du tour, le Lycée. Freine trop tard et c'est tout droit. Ton temps en commentaire 👇\n\n#simracing #pilotage #freinage #magnycours #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-04-freine-comme-un-pro/04-freine-lycee.mp4",
+        "thumbOffset": 1000
+      }
     }
   ]
 }
