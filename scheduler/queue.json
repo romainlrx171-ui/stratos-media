@@ -1098,13 +1098,16 @@
       "id": "freine-comme-un-pro-adelaide",
       "title": "Reel « Tu freines comme un pro ? » 1/4 : Adélaïde (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok »)",
       "publishAt": "2026-12-05T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "caption": "Adélaïde, 220 km/h. Reste appuyé sur l'écran pile là où tu freinerais. Le chrono part quand Romain freine. Fais une capture et poste ton temps en commentaire 👇\n\n#simracing #pilotage #freinage #magnycours #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-04-freine-comme-un-pro/01-freine-adelaide.mp4",
         "thumbOffset": 1000
-      }
+      },
+      "mediaId": "17987325785902865",
+      "permalink": "https://www.instagram.com/reel/Dgk5DjKzfIK/",
+      "publishedAt": "2026-12-05T18:11:04.568Z"
     },
     {
       "id": "freine-comme-un-pro-180",
