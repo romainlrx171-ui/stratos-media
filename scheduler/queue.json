@@ -1113,13 +1113,16 @@
       "id": "freine-comme-un-pro-180",
       "title": "Reel « Tu freines comme un pro ? » 2/4 : 180° (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok »)",
       "publishAt": "2026-12-07T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "caption": "Le 180° de Magny-Cours. Tu freines où ? Mets pause, capture, et dis-nous ton temps. Le plus proche de 0,000 gagne notre respect.\n\n#simracing #pilotage #freinage #magnycours #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-04-freine-comme-un-pro/02-freine-180.mp4",
         "thumbOffset": 1000
-      }
+      },
+      "mediaId": "18131742970865055",
+      "permalink": "https://www.instagram.com/reel/Dgp6l0jBHWh/",
+      "publishedAt": "2026-12-07T17:00:44.773Z"
     },
     {
       "id": "freine-comme-un-pro-chateau",
