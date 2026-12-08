@@ -1126,8 +1126,8 @@
     },
     {
       "id": "freine-comme-un-pro-chateau",
-      "title": "Reel « Tu freines comme un pro ? » 3/4 : Château d'Eau (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok »)",
-      "publishAt": "2026-12-09T18:00:00+01:00",
+      "title": "Reel « Tu freines comme un pro ? » 3/4 : Château d'Eau (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok ») ; decale au 10/12 pour laisser le 09/12 au J8",
+      "publishAt": "2026-12-10T18:00:00+01:00",
       "status": "scheduled",
       "facebook": false,
       "instagram": {
@@ -1156,6 +1156,18 @@
       "instagram": {
         "caption": "Ton attaque de frein est beaucoup trop timide.\n\nJour 7 de Pilote en 100 jours. En voiture de course, au point de freinage, tu freines le plus fort et le plus vite possible. Pas comme en voiture de ville, tout doucement : c'est au tout début du freinage, quand tu as le plus de vitesse et le plus d'appui, que la voiture ralentit le plus. La pression maximale doit arriver dès l'impact.\n\nÀ l'image : un élève et Romain au Château d'Eau, en F4 à Magny-Cours, avec la vraie courbe de frein. 75 % de frein en 0,5 s pour l'élève, en 0,2 s pour Romain.\n\nAbonne-toi : demain, jour 8, la suite du freinage.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/6dd0260a0143ed73e4b9c530fd535c1474e5f7aa/posts/2026-12-08-pilote-100-jours-j7/j7-attaque-de-frein.mp4",
+        "thumbOffset": 1000
+      },
+      "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j8",
+      "title": "Reel J8 Pilote en 100 jours « Tu lâches le frein d'un coup » (GO de Romain 08/12 : « Oui valide tu peux prevoir de poster »)",
+      "publishAt": "2026-12-09T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "Tu lâches le frein d'un coup, et c'est ça qui te coûte du temps.\n\nJour 8 de Pilote en 100 jours. Après l'attaque, la deuxième partie du freinage : le dégressif. Tout relâcher d'un coup, c'est l'erreur. Redescends progressivement la pédale : plus tu mets d'angle de volant, plus tu retires de frein. C'est ce qui te garde de la vitesse dans le virage sans que l'avant glisse, et c'est ce qui sépare les bons pilotes des mauvais.\n\nSans ABS, les roues bloquent et tu tires tout droit. Avec ABS, en GT3, l'ABS fait le travail, mais il te coûte quand même du temps.\n\nÀ l'image : le même élève et Romain au Château d'Eau, en F4 à Magny-Cours, avec la vraie courbe de frein. De 50 % à 0 en 0,2 s pour l'élève, en 0,7 s pour Romain.\n\nAbonne-toi : demain, jour 9.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/7a07e9d0054dd52dd4d616411e3274afd5af0e77/posts/2026-12-09-pilote-100-jours-j8/j8-degressif.mp4",
         "thumbOffset": 1000
       },
       "facebook": false
