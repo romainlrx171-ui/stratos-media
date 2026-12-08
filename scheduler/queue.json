@@ -1152,13 +1152,16 @@
       "id": "pilote-100-jours-j7",
       "title": "Reel J7 Pilote en 100 jours « Ton attaque de frein est beaucoup trop timide » (GO de Romain 08/12 : « je valide prepare le pour demain sur insta et tiktok »)",
       "publishAt": "2026-12-08T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Ton attaque de frein est beaucoup trop timide.\n\nJour 7 de Pilote en 100 jours. En voiture de course, au point de freinage, tu freines le plus fort et le plus vite possible. Pas comme en voiture de ville, tout doucement : c'est au tout début du freinage, quand tu as le plus de vitesse et le plus d'appui, que la voiture ralentit le plus. La pression maximale doit arriver dès l'impact.\n\nÀ l'image : un élève et Romain au Château d'Eau, en F4 à Magny-Cours, avec la vraie courbe de frein. 75 % de frein en 0,5 s pour l'élève, en 0,2 s pour Romain.\n\nAbonne-toi : demain, jour 8, la suite du freinage.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/6dd0260a0143ed73e4b9c530fd535c1474e5f7aa/posts/2026-12-08-pilote-100-jours-j7/j7-attaque-de-frein.mp4",
         "thumbOffset": 1000
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "17984169995918654",
+      "permalink": "https://www.instagram.com/reel/DgsfY6XyETR/",
+      "publishedAt": "2026-12-08T17:01:05.586Z"
     },
     {
       "id": "pilote-100-jours-j8",
