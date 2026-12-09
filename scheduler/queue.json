@@ -1167,13 +1167,16 @@
       "id": "pilote-100-jours-j8",
       "title": "Reel J8 Pilote en 100 jours « Tu lâches le frein d'un coup » (GO de Romain 08/12 : « Oui valide tu peux prevoir de poster »)",
       "publishAt": "2026-12-09T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Tu lâches le frein d'un coup, et c'est ça qui te coûte du temps.\n\nJour 8 de Pilote en 100 jours. Après l'attaque, la deuxième partie du freinage : le dégressif. Tout relâcher d'un coup, c'est l'erreur. Redescends progressivement la pédale : plus tu mets d'angle de volant, plus tu retires de frein. C'est ce qui te garde de la vitesse dans le virage sans que l'avant glisse, et c'est ce qui sépare les bons pilotes des mauvais.\n\nSans ABS, les roues bloquent et tu tires tout droit. Avec ABS, en GT3, l'ABS fait le travail, mais il te coûte quand même du temps.\n\nÀ l'image : le même élève et Romain au Château d'Eau, en F4 à Magny-Cours, avec la vraie courbe de frein. De 50 % à 0 en 0,2 s pour l'élève, en 0,7 s pour Romain.\n\nAbonne-toi : demain, jour 9.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/7a07e9d0054dd52dd4d616411e3274afd5af0e77/posts/2026-12-09-pilote-100-jours-j8/j8-degressif.mp4",
         "thumbOffset": 1000
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "17978426736159229",
+      "permalink": "https://www.instagram.com/reel/DgvELpfBWru/",
+      "publishedAt": "2026-12-09T17:00:59.234Z"
     },
     {
       "id": "pilote-100-jours-j9",
