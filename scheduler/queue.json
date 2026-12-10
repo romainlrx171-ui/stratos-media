@@ -1182,13 +1182,16 @@
       "id": "pilote-100-jours-j9",
       "title": "Reel J9 Pilote en 100 jours « La ligne de course te fait devenir un moins bon pilote » (GO de Romain 08/12 : « Oui, programme »)",
       "publishAt": "2026-12-10T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "La ligne de course te fait devenir un moins bon pilote.\n\nJour 9 de Pilote en 100 jours. Suis-la plus de 15 tours et tu te limites à sa vitesse. Elle t'empêche de réfléchir : tu regardes juste sa couleur, elle passe au rouge, tu freines. Le jour où tu l'enlèves, tu perds deux secondes au tour.\n\nElle est faite pour le joueur moyen, pas pour le bon. Avec elle, tu ne te poses jamais de questions sur tes repères et tes points de frein, qui évoluent tour par tour avec ta confiance et tes sensations dans la voiture. C'est cette sensation de pilotage qu'on travaille chez Stratos Académie.\n\nUtile pour débuter. Mais elle limite très vite ce que tu peux apprendre.\n\nÀ l'image : un tour en F4 à Magny-Cours, ligne de course activée.\n\nAbonne-toi : demain, jour 10.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/1de592ad5324b13feba2b88bb510fab0641704a3/posts/2026-12-10-pilote-100-jours-j9/j9-ligne-de-course.mp4",
         "thumbOffset": 1000
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18128852927516177",
+      "permalink": "https://www.instagram.com/reel/Dgxr7k9ThZ3/",
+      "publishedAt": "2026-12-10T17:26:47.920Z"
     },
     {
       "id": "pilote-100-jours-j10",
