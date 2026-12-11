@@ -1219,6 +1219,18 @@
         "thumbOffset": 1000
       },
       "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j12",
+      "title": "Reel J12 Pilote en 100 jours « La voiture bouge beaucoup plus que toi » : le cercle de grip (consigne de Romain 11/12 : « crée-les et prévois-les »)",
+      "publishAt": "2026-12-13T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "La voiture bouge beaucoup plus que toi quand tu conduis.\n\nJour 12 de Pilote en 100 jours. L'objectif : rester à la limite du cercle de grip du pneu, le plus souvent possible.\n\nLa voiture bouge vers l'avant, vers l'arrière et sur les côtés. Ce qu'on oublie : ce sont les pneus qui subissent ce mouvement. C'est la seule chose de la voiture en contact avec le circuit, à tout moment du tour.\n\nUn pneu a une limite de grip : c'est le bord du cercle. Tu ne peux pas braquer à fond avec 100 % d'accélérateur, ni freiner à 100 % et braquer au maximum, et espérer que la voiture tourne.\n\nLes pilotes moins agressifs sur l'accélérateur et le frein font mieux tourner la voiture : ils restent à la limite latérale du grip. Ceux qui poussent trop sortent du cercle, et là, rien ne va plus.\n\nAbonne-toi : demain, jour 13.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/1522da12eb6aa80636b4cec33a9784c74281208a/posts/2026-12-13-pilote-100-jours-j12/j12-cercle-de-grip.mp4",
+        "thumbOffset": 1000
+      },
+      "facebook": false
     }
   ]
 }
