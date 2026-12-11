@@ -1231,6 +1231,18 @@
         "thumbOffset": 1000
       },
       "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j13",
+      "title": "Reel J13 Pilote en 100 jours « Tu braques plus, elle tourne moins » : le sous-virage (consigne de Romain 11/12 : « crée-les et prévois-les »)",
+      "publishAt": "2026-12-14T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "Tu braques plus et la voiture tourne moins ? C'est du sous-virage.\n\nJour 13 de Pilote en 100 jours. Tourner plus ne sera jamais la solution : ça se règle au frein.\n\nLe sous-virage, c'est l'avant qui glisse et n'accroche plus à la piste. Deux causes : la vitesse, et l'appui sur les pneus avant. Braquer davantage ne fait qu'en ajouter.\n\nCause 1 : tu as freiné trop tard, tu arrives trop vite à l'entrée du virage. Freine plus tôt.\n\nCause 2 : pas assez de poids sur l'avant. Si tu lâches le frein d'un coup, l'avant se lève et tu perds l'appui sur les pneus avant. Là, freiner plus tôt ne suffit pas : garde un tout petit peu de frein pour laisser du poids sur l'avant et faire pivoter la voiture.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/6c74bd4ebce96ce02f5b148f6dfa5d7f76b463f1/posts/2026-12-14-pilote-100-jours-j13/j13-sous-virage.mp4",
+        "thumbOffset": 1000
+      },
+      "facebook": false
     }
   ]
 }
