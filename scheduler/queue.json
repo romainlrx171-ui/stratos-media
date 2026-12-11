@@ -1127,7 +1127,7 @@
     {
       "id": "freine-comme-un-pro-chateau",
       "title": "Reel « Tu freines comme un pro ? » 3/4 : Château d'Eau (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok ») ; decale au 10/12 pour laisser le 09/12 au J8",
-      "publishAt": "2026-12-12T18:00:00+01:00",
+      "publishAt": "2026-12-15T18:00:00+01:00",
       "status": "scheduled",
       "facebook": false,
       "instagram": {
@@ -1139,7 +1139,7 @@
     {
       "id": "freine-comme-un-pro-lycee",
       "title": "Reel « Tu freines comme un pro ? » 4/4 : Lycée (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok ») ; decale au 13/12 pour laisser le 11/12 au J10 (Romain 08/12 : « la serie prend priorite sur tout »)",
-      "publishAt": "2026-12-13T18:00:00+01:00",
+      "publishAt": "2026-12-16T18:00:00+01:00",
       "status": "scheduled",
       "facebook": false,
       "instagram": {
@@ -1207,6 +1207,18 @@
       "mediaId": "18239551051324893",
       "permalink": "https://www.instagram.com/reel/Dg0ZFzJT2R6/",
       "publishedAt": "2026-12-11T18:39:55.269Z"
+    },
+    {
+      "id": "pilote-100-jours-j11",
+      "title": "Reel J11 Pilote en 100 jours « Tu es trop crispé » (consigne de Romain 11/12 : « crée-les et prévois-les »)",
+      "publishAt": "2026-12-12T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "Tu pilotes comme ça, tout crispé ?\n\nJour 11 de Pilote en 100 jours. Il faut savoir te relâcher : prends le volant tranquillement, baisse les épaules et respire. Pas d'apnée pendant ton tour sur le simulateur.\n\nDétends-toi et laisse le volant te donner ses informations. Ensuite seulement, tu lui transmets les tiennes.\n\nLa plupart des débutants conduisent avec les épaules jusqu'aux oreilles. Ils sont tellement crispés sur le volant qu'ils ne sentent plus rien de ce que la voiture leur dit, et ils mettent de grands coups de volant. Dans cette position, impossible d'avoir des gestes fluides.\n\nDans les lignes droites, respire et baisse les épaules. Conduis à partir des épaules, pas avec les avant-bras crispés. Pour beaucoup de débutants, c'est un des plus gros déblocages.\n\nAbonne-toi : demain, jour 12.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/0bf36a5fd4c9102e54ae3a50371ed5ca9273b16a/posts/2026-12-12-pilote-100-jours-j11/j11-trop-crispe.mp4",
+        "thumbOffset": 1000
+      },
+      "facebook": false
     }
   ]
 }
