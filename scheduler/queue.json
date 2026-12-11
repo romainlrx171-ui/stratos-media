@@ -1197,13 +1197,16 @@
       "id": "pilote-100-jours-j10",
       "title": "Reel J10 Pilote en 100 jours « Tu te concentres sur les mauvais virages » (GO de Romain 08/12 : « Oui, programme »)",
       "publishAt": "2026-12-11T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Tu te concentres sur les mauvais virages.\n\nJour 10 de Pilote en 100 jours. La clé du sport automobile, c'est de garder ta vitesse avant les longues lignes droites. Pas les virages à sensations, ni ceux où tu freines le plus tard.\n\nSouvent, c'est dans les virages qui paraissent les plus simples que tu perds ou que tu gagnes le plus de temps. Un léger enchaînement, un simple lâcher de gaz, comme la dernière chicane de Magny-Cours : tu y perds beaucoup avec la ligne droite derrière.\n\nChaque km/h gagné en sortie avant une ligne droite est très dur à rattraper après. Freiner 5 mètres plus loin pour gagner un dixième, c'est en perdre 4 ou 5 en sortie.\n\nLes vraies données, en F4 à Magny-Cours : mon meilleur tour contre celui d'un élève. Dans la dernière chicane, il lâche et freine, je garde du gaz : 0,44 s perdues dans la chicane, encore 0,28 s dans la ligne droite.\n\nAbonne-toi pour la suite.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/a8aac9eac02e249a368d7b088824dbb3edf4ae7a/posts/2026-12-11-pilote-100-jours-j10/j10-mauvais-virages.mp4",
         "thumbOffset": 1000
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18239551051324893",
+      "permalink": "https://www.instagram.com/reel/Dg0ZFzJT2R6/",
+      "publishedAt": "2026-12-11T18:39:55.269Z"
     }
   ]
 }
