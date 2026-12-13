@@ -19,11 +19,16 @@ try {
   const enRetard = posts
     .filter((p) => new Date(p.publishAt).getTime() < now - 15 * 60 * 1000)
     .sort((a, b) => new Date(a.publishAt) - new Date(b.publishAt));
-  const actifs = JSON.parse(gh("run", "list", "-R", REPO, "-w", "publish-instagram.yml", "-L", "10", "--json", "status,displayTitle,event"))
+  const actifs = JSON.parse(gh("run", "list", "-R", REPO, "-w", "publish-instagram.yml", "-L", "10", "--json", "status,databaseId"))
     .filter((r) => ["in_progress", "queued", "pending", "waiting", "requested"].includes(r.status));
 
   if (enRetard.length) {
     const p = enRetard[0];
+    // Le relais publie tout seul dans les 10 min : au-delà de 30 min de retard, le robot en cours est bloqué.
+    // Un lancement only_id attendrait derrière lui (même groupe de concurrence) : on l'arrête d'abord.
+    if (new Date(p.publishAt).getTime() < now - 30 * 60 * 1000) {
+      for (const r of actifs) { gh("run", "cancel", String(r.databaseId), "-R", REPO); log(`robot ${r.databaseId} bloqué : arrêté`); }
+    }
     gh("workflow", "run", "publish-instagram.yml", "-R", REPO, "-f", `only_id=${p.id}`, "-f", "dry_run=0");
     log(`RETARD ${p.id} (prévu ${p.publishAt}) : publication lancée`);
   } else if (posts.length && !actifs.length) {
