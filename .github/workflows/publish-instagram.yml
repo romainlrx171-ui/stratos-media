@@ -1,6 +1,10 @@
 name: Publier Instagram (Stratos)
 
 on:
+  # Un post ajouté ou déplacé dans la file relance le relais s'il s'était arrêté (les commits du robot ne déclenchent rien).
+  push:
+    branches: [main]
+    paths: ["scheduler/queue.json"]
   schedule:
     - cron: "*/10 * * * *"
     # GitHub saute la plupart des passages toutes les 10 min : quatre passages de plus autour des créneaux (heure UTC).
@@ -23,6 +27,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write   # le relais relance ce workflow
 
 jobs:
   publish:
@@ -47,3 +52,14 @@ jobs:
           git config user.email "stratos-bot@users.noreply.github.com"
           git add scheduler/queue.json
           git diff --cached --quiet || (git commit -m "scheduler: état de publication" && git pull --rebase && git push)
+      - name: Passer le relais (toujours un robot éveillé tant qu'un post est programmé)
+        if: always() && inputs.only_id == '' && inputs.dry_run != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull -q --rebase || true
+          if node -e "const q=require('./scheduler/queue.json');process.exit(q.posts.some(p=>p.status==='scheduled')?0:1)"; then
+            gh workflow run publish-instagram.yml --ref main && echo "Relais passé."
+          else
+            echo "Plus aucun post programmé : pas de relais."
+          fi

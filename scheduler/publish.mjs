@@ -202,16 +202,19 @@ async function passage() {
 
 await passage();
 
-// Attend l'heure du post suivant tant qu'elle tombe dans la fenêtre de ce lancement.
+// Relais (13/12/2026, après J10 et J12 partis en retard : GitHub saute la plupart des passages programmés).
+// Le lancement reste en veille jusqu'à 5 h 20 : toutes les 10 min au plus, il relit la file (un post ajouté entre-temps est vu)
+// et publie ce qui est dû. Puis le workflow relance lui-même un lancement tant qu'il reste un post programmé :
+// il y a toujours un robot éveillé, sans dépendre des passages programmés de GitHub.
+const PAS = 10 * 60 * 1000;
 while (!ONLY && !DRY) {
+  const reste = DEBUT + FENETRE - Date.now();
+  if (reste <= 0) break;
   const dates = queue.posts.filter((p) => p.status === "scheduled").map((p) => new Date(p.publishAt).getTime()).sort((a, b) => a - b);
-  if (!dates.length) break;
-  const cible = Math.max(dates[0], derniere ? derniere + ECART : 0, Date.now());
-  if (cible > DEBUT + FENETRE) {
-    console.log(`\nProchain post le ${new Date(dates[0]).toISOString()} : pour un lancement suivant.`);
-    break;
-  }
-  console.log(`\nJ'attends ${Math.round((cible - Date.now()) / 60000)} min, jusqu'à ${new Date(cible).toISOString()}.`);
-  await new Promise((r) => setTimeout(r, Math.max(0, cible - Date.now()) + 5000));
+  if (!dates.length) { console.log("\nPlus aucun post programmé : fin du relais."); break; }
+  const cible = Math.max(dates[0], derniere ? derniere + ECART : 0);
+  const attente = Math.min(Math.max(0, cible - Date.now()) + 5000, PAS, reste);
+  console.log(`\nProchain post ${new Date(dates[0]).toISOString()} : je relis la file dans ${Math.round(attente / 60000)} min.`);
+  await new Promise((r) => setTimeout(r, attente));
   await passage();
 }
