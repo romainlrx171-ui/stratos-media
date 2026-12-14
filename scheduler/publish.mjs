@@ -8,6 +8,10 @@
 // Texte alternatif optionnel : instagram.altText (image seule) ou instagram.altTexts[] (carrousel).
 // Carrousel avec vidéos : instagram.carouselItems[] (voir createContainer) ; Facebook garde imageUrls.
 // Texte Facebook différent (ex. lien cliquable au lieu de « lien en bio ») : instagram.facebookCaption (sinon la légende Instagram).
+// Trial Reel (reel montré d'abord aux non-abonnés, hors grille) : instagram.trial = "manual" (reste hors grille,
+// partage seulement à la main dans l'appli : choix de Romain le 14/12/2026, pas deux reels du même sujet sur la grille)
+// ou "auto" (Instagram le partage aux abonnés s'il marche). Un trial ne part jamais sur Facebook.
+// Sa légende doit différer de celle du reel d'origine, sinon alreadyLive() le croit déjà publié.
 import fs from "node:fs";
 import { execSync } from "node:child_process";
 
@@ -55,6 +59,13 @@ function extras(ig, altText) {
   return out;
 }
 
+function trialParams(ig) {
+  if (!ig.trial) return {};
+  const strategy = { manual: "MANUAL", auto: "SS_PERFORMANCE" }[ig.trial];
+  if (!strategy) throw new Error(`instagram.trial inconnu : ${ig.trial} (manual ou auto)`);
+  return { trial_params: JSON.stringify({ graduation_strategy: strategy }) };
+}
+
 async function createContainer(ig) {
   // Story : instagram.story = true, avec videoUrl OU imageUrl (JPG) ; pas de légende, pas de sticker par l'API.
   if (ig.story) {
@@ -65,7 +76,7 @@ async function createContainer(ig) {
   }
   if (ig.videoUrl) {
     // Couverture : instagram.thumbOffset = instant en millisecondes.
-    const { id } = await api("POST", `${IG}/media`, { media_type: "REELS", video_url: ig.videoUrl, caption: ig.caption, ...(ig.thumbOffset ? { thumb_offset: String(ig.thumbOffset) } : {}), ...extras(ig) });
+    const { id } = await api("POST", `${IG}/media`, { media_type: "REELS", video_url: ig.videoUrl, caption: ig.caption, ...(ig.thumbOffset ? { thumb_offset: String(ig.thumbOffset) } : {}), ...trialParams(ig), ...extras(ig) });
     await waitReady(id);
     return id;
   }
@@ -168,7 +179,7 @@ async function passage() {
         // Déjà publié ici : une erreur de lecture du lien ne doit jamais relancer une publication.
         const permalink = await api("GET", id, { fields: "permalink" }).then((r) => r.permalink || "").catch(() => "");
         Object.assign(post, { status: "published", mediaId: id, permalink, publishedAt: new Date().toISOString() });
-        if (post.facebook !== false) post.facebook = { status: "pending" };
+        if (post.facebook !== false && !post.instagram.trial) post.facebook = { status: "pending" };
         console.log(`  PUBLIÉ : ${permalink}`);
       }
     } catch (e) {

@@ -1249,6 +1249,30 @@
         "thumbOffset": 1000
       },
       "facebook": false
+    },
+    {
+      "id": "trial-race-night-A",
+      "title": "TRIAL REEL A · Race Night 17/12, format maison « Tu freines où, là ? » (Imola, descente vers Rivazza) — trial manuel, hors grille, pas de Facebook (plan Trial Reels validé 14/12)",
+      "publishAt": "2026-12-15T12:30:00+01:00",
+      "status": "scheduled",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-15-trial-race-night/race-night-trial-A.mp4",
+        "caption": "Tu freines où, là ? La descente vers Rivazza, à Imola, en GT3.\n\nJeudi 17 décembre, c'est la Race Night : les 2 Heures d'Imola. Une heure d'essais, puis deux heures de course en relais contre les pilotes du centre.\n\n18 h 30 – 21 h 30 · 45 € le pilote · 8 places.\n\nRéserve ta place : lien en bio."
+      }
+    },
+    {
+      "id": "trial-race-night-B",
+      "title": "TRIAL REEL B · Race Night 17/12, plein écran « Jeudi soir, c'est toi au volant » (Imola, freinage au panneau 150) — trial manuel, hors grille, pas de Facebook",
+      "publishAt": "2026-12-15T20:30:00+01:00",
+      "status": "scheduled",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-15-trial-race-night/race-night-trial-B.mp4",
+        "caption": "Jeudi soir, c'est toi au volant.\n\nLes 2 Heures d'Imola, en GT3 : la Race Night de décembre chez Stratos Académie. Essais, puis deux heures de course en relais, entre passionnés.\n\nJeudi 17/12 · 18 h 30 – 21 h 30 · 45 € le pilote · 8 places.\n\nRéserve : lien en bio."
+      }
     }
   ]
 }
