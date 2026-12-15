@@ -1257,13 +1257,16 @@
       "id": "trial-race-night-A",
       "title": "TRIAL REEL A · Race Night 17/12, format maison « Tu freines où, là ? » (Imola, descente vers Rivazza) — trial manuel, hors grille, pas de Facebook (plan Trial Reels validé 14/12)",
       "publishAt": "2026-12-15T12:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-15-trial-race-night/race-night-trial-A.mp4",
         "caption": "Tu freines où, là ? La descente vers Rivazza, à Imola, en GT3.\n\nJeudi 17 décembre, c'est la Race Night : les 2 Heures d'Imola. Une heure d'essais, puis deux heures de course en relais contre les pilotes du centre.\n\n18 h 30 – 21 h 30 · 45 € le pilote · 8 places.\n\nRéserve ta place : lien en bio."
-      }
+      },
+      "mediaId": "18128536955613112",
+      "permalink": "https://www.instagram.com/reel/Dg97MEvh42I/",
+      "publishedAt": "2026-12-15T11:30:33.670Z"
     },
     {
       "id": "trial-race-night-B",
