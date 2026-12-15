@@ -1276,6 +1276,102 @@
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-15-trial-race-night/race-night-trial-B.mp4",
         "caption": "Jeudi soir, c'est toi au volant.\n\nLes 2 Heures d'Imola, en GT3 : la Race Night de décembre chez Stratos Académie. Essais, puis deux heures de course en relais, entre passionnés.\n\nJeudi 17/12 · 18 h 30 – 21 h 30 · 45 € le pilote · 8 places.\n\nRéserve : lien en bio."
       }
+    },
+    {
+      "id": "trial-court-j6",
+      "title": "TRIAL REEL · J6 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; en attente du GO de Romain",
+      "publishAt": "2026-12-16T12:30:00+01:00",
+      "status": "paused",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J6-court.mp4",
+        "caption": "Remets les gaz progressivement en sortie de virage.\n\nSi tu utilises l'accélérateur comme un interrupteur, l'arrière part et tu finis en tête-à-queue.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
+      }
+    },
+    {
+      "id": "trial-court-j12",
+      "title": "TRIAL REEL · J12 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; en attente du GO de Romain",
+      "publishAt": "2026-12-16T20:30:00+01:00",
+      "status": "paused",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J12-court.mp4",
+        "caption": "Tout braquer et accélérer à fond : le pneu ne peut pas faire les deux.\n\nC'est le cercle d'adhérence. Reste au bord, n'en sors pas.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
+      }
+    },
+    {
+      "id": "trial-court-j7",
+      "title": "TRIAL REEL · J7 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; en attente du GO de Romain",
+      "publishAt": "2026-12-17T12:30:00+01:00",
+      "status": "paused",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J7-court.mp4",
+        "caption": "Freine fort, tout de suite.\n\nBeaucoup de débutants montent doucement sur la pédale. Il faut faire l'inverse : repère ton point de frein, puis appuie au maximum très vite.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
+      }
+    },
+    {
+      "id": "trial-court-j13",
+      "title": "TRIAL REEL · J13 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; en attente du GO de Romain",
+      "publishAt": "2026-12-17T20:30:00+01:00",
+      "status": "paused",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J13-court.mp4",
+        "caption": "Tourner plus ne sera jamais la solution.\n\nQuand tu lâches le frein d'un coup, l'avant se lève et perd son appui. Garde un tout petit peu de frein pour faire pivoter la voiture.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
+      }
+    },
+    {
+      "id": "trial-court-j8",
+      "title": "TRIAL REEL · J8 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; en attente du GO de Romain",
+      "publishAt": "2026-12-18T12:30:00+01:00",
+      "status": "paused",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J8-court.mp4",
+        "caption": "Plus tu tournes le volant, plus tu retires du frein.\n\nNe lâche pas la pédale d'un coup : redescends progressivement.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
+      }
+    },
+    {
+      "id": "trial-court-j9",
+      "title": "TRIAL REEL · J9 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; en attente du GO de Romain",
+      "publishAt": "2026-12-18T20:30:00+01:00",
+      "status": "paused",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J9-court.mp4",
+        "caption": "Tu suis encore la ligne de course ?\n\nElle est utile pour débuter, mais elle limite vite ton apprentissage : tu regardes sa couleur au lieu de chercher tes repères.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
+      }
+    },
+    {
+      "id": "trial-court-j10",
+      "title": "TRIAL REEL · J10 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; en attente du GO de Romain",
+      "publishAt": "2026-12-19T12:30:00+01:00",
+      "status": "paused",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J10-court.mp4",
+        "caption": "Le temps se gagne souvent dans les virages qui paraissent les plus simples.\n\nUn kilomètre-heure gagné avant une longue ligne droite est très difficile à rattraper.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
+      }
+    },
+    {
+      "id": "trial-court-j11",
+      "title": "TRIAL REEL · J11 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; en attente du GO de Romain",
+      "publishAt": "2026-12-19T20:30:00+01:00",
+      "status": "paused",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J11-court.mp4",
+        "caption": "Baisse les épaules et respire.\n\nCrispé sur le volant, tu ne sens plus ce que la voiture te dit. Profite des lignes droites pour te relâcher.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
+      }
     }
   ]
 }
