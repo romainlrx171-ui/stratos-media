@@ -1128,13 +1128,16 @@
       "id": "freine-comme-un-pro-chateau",
       "title": "Reel « Tu freines comme un pro ? » 3/4 : Château d'Eau (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok ») ; decale au 10/12 pour laisser le 09/12 au J8",
       "publishAt": "2026-12-15T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "caption": "Château d'Eau. Un pilote ELMS freine pile là. Et toi ? Pause, capture, commentaire.\n\n#simracing #pilotage #freinage #magnycours #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-04-freine-comme-un-pro/03-freine-chateau.mp4",
         "thumbOffset": 1000
-      }
+      },
+      "mediaId": "18056154077648727",
+      "permalink": "https://www.instagram.com/reel/Dg-g9DHSK7b/",
+      "publishedAt": "2026-12-15T17:00:39.202Z"
     },
     {
       "id": "freine-comme-un-pro-lycee",
