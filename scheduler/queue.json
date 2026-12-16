@@ -1263,13 +1263,16 @@
       "id": "pilote-100-jours-j14",
       "title": "Reel J14 Pilote en 100 jours « Ferme les yeux et fais ton tour » (GO de Romain 16/12 : « tu peux la poster sur Instagram. Si elle passe tous nos contrôles »)",
       "publishAt": "2026-12-16T21:25:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Si tu n'arrives pas à faire ton tour les yeux fermés, tu ne connais pas assez bien le circuit.\n\nJour 14 de Pilote en 100 jours. Fais le test maintenant, chez toi : ferme les yeux, lance un chrono et fais le tour de ton circuit favori dans ta tête. Chaque freinage, chaque corde, chaque angle de braquage, chaque réaccélération. Le tour fini, arrête le chrono.\n\nLoin de ton temps sur le simulateur ? Tu as des trous, et tu sais quoi travailler. Tout proche ? Tu sais déjà ce qui t'attend : tu es prêt.\n\nJe le fais tout le temps à l'hôtel avant d'aller au circuit, c'est ce qui m'aide le plus à apprendre les circuits.\n\nEssaye maintenant et mets en commentaire l'écart entre ton temps sur le simu et ton temps dans ta tête. On va voir qui est le plus proche.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/9a3c9c3620bdeae83e5eb0114a701ece83c90e8f/posts/2026-12-16-pilote-100-jours-j14/j14-yeux-fermes.mp4",
         "thumbOffset": 1000
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18044453300895818",
+      "permalink": "https://www.instagram.com/reel/DhBd3Xwuali/",
+      "publishedAt": "2026-12-16T20:31:44.441Z"
     },
     {
       "id": "trial-race-night-A",
