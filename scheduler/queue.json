@@ -1270,7 +1270,9 @@
         "thumbOffset": 1000
       },
       "facebook": {
-        "status": "pending"
+        "status": "published",
+        "id": "1166788359439916",
+        "publishedAt": "2026-12-16T20:41:59.438Z"
       },
       "mediaId": "18044453300895818",
       "permalink": "https://www.instagram.com/reel/DhBd3Xwuali/",
