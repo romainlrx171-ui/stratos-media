@@ -1143,13 +1143,16 @@
       "id": "freine-comme-un-pro-lycee",
       "title": "Reel « Tu freines comme un pro ? » 4/4 : Lycée (GO de Romain 04/12 : « Prévois-les dans les 7 prochains jours sur Instagram et TikTok ») ; decale au 13/12 pour laisser le 11/12 au J10 (Romain 08/12 : « la serie prend priorite sur tout »)",
       "publishAt": "2026-12-16T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "caption": "Dernier freinage du tour, le Lycée. Freine trop tard et c'est tout droit. Ton temps en commentaire 👇\n\n#simracing #pilotage #freinage #magnycours #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-04-freine-comme-un-pro/04-freine-lycee.mp4",
         "thumbOffset": 1000
-      }
+      },
+      "mediaId": "18419608276093282",
+      "permalink": "https://www.instagram.com/reel/DhBFvuSsOKV/",
+      "publishedAt": "2026-12-16T17:00:44.058Z"
     },
     {
       "id": "pilote-100-jours-j7",
