@@ -1269,7 +1269,9 @@
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/9a3c9c3620bdeae83e5eb0114a701ece83c90e8f/posts/2026-12-16-pilote-100-jours-j14/j14-yeux-fermes.mp4",
         "thumbOffset": 1000
       },
-      "facebook": false,
+      "facebook": {
+        "status": "pending"
+      },
       "mediaId": "18044453300895818",
       "permalink": "https://www.instagram.com/reel/DhBd3Xwuali/",
       "publishedAt": "2026-12-16T20:31:44.441Z"
