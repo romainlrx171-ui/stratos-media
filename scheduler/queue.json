@@ -1405,13 +1405,16 @@
       "id": "trial-court-j13",
       "title": "TRIAL REEL · J13 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; GO de Romain le 15/12",
       "publishAt": "2026-12-17T20:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J13-court.mp4",
         "caption": "Tourner plus ne sera jamais la solution.\n\nQuand tu lâches le frein d'un coup, l'avant se lève et perd son appui. Garde un tout petit peu de frein pour faire pivoter la voiture.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18499310590137570",
+      "permalink": "https://www.instagram.com/reel/DhD7wMBOmSC/",
+      "publishedAt": "2026-12-17T19:31:04.736Z"
     },
     {
       "id": "trial-court-j8",
