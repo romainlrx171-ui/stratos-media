@@ -1282,14 +1282,17 @@
       "id": "trial-j14-court",
       "title": "TRIAL REEL — J14 version courte recoupée (27,6 s) — trial manuel, hors grille, pas de Facebook ; GO de Romain le 17/12 (« tu les postes directement en trial reels »)",
       "publishAt": "2026-12-17T01:31:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/af557d03d906d2410a0d7831b45a0723d5b15aea/posts/2026-12-17-trial-j14-variantes/j14-court.mp4",
         "caption": "Ferme les yeux, lance un chrono et fais ton tour dans ta tête.\n\nLoin de ton temps sur le simulateur ? Tu as des trous, et tu sais quoi travailler.\n\nMets ton écart en commentaire, on va voir qui est le plus proche.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie",
         "thumbOffset": 1000
-      }
+      },
+      "mediaId": "18104764169387990",
+      "permalink": "https://www.instagram.com/reel/DhB54eMBX8y/",
+      "publishedAt": "2026-12-17T00:36:15.529Z"
     },
     {
       "id": "trial-j14-accroche",
