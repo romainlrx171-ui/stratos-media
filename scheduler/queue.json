@@ -1279,6 +1279,45 @@
       "publishedAt": "2026-12-16T20:31:44.441Z"
     },
     {
+      "id": "trial-j14-court",
+      "title": "TRIAL REEL — J14 version courte recoupée (27,6 s) — trial manuel, hors grille, pas de Facebook ; GO de Romain le 17/12 (« tu les postes directement en trial reels »)",
+      "publishAt": "2026-12-17T01:31:00+01:00",
+      "status": "scheduled",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/af557d03d906d2410a0d7831b45a0723d5b15aea/posts/2026-12-17-trial-j14-variantes/j14-court.mp4",
+        "caption": "Ferme les yeux, lance un chrono et fais ton tour dans ta tête.\n\nLoin de ton temps sur le simulateur ? Tu as des trous, et tu sais quoi travailler.\n\nMets ton écart en commentaire, on va voir qui est le plus proche.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie",
+        "thumbOffset": 1000
+      }
+    },
+    {
+      "id": "trial-j14-accroche",
+      "title": "TRIAL REEL — J14 avec une autre accroche (« ce que je fais à l'hôtel avant chaque course », 47,8 s) — trial manuel, hors grille, pas de Facebook ; GO de Romain le 17/12 (« tu les postes directement en trial reels »)",
+      "publishAt": "2026-12-17T01:32:00+01:00",
+      "status": "scheduled",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/af557d03d906d2410a0d7831b45a0723d5b15aea/posts/2026-12-17-trial-j14-variantes/j14-accroche.mp4",
+        "caption": "Ce que je fais à l'hôtel avant chaque course : mon tour, les yeux fermés, chrono lancé.\n\nFais le test chez toi. Loin de ton temps sur le simulateur ? Tu as des trous, et tu sais quoi travailler. Tout proche ? Tu es prêt.\n\nMets ton écart en commentaire, on va voir qui est le plus proche.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie",
+        "thumbOffset": 1000
+      }
+    },
+    {
+      "id": "trial-j14-anim",
+      "title": "TRIAL REEL — J14 avec animations (chrono, tracé, écart ; 52,7 s) — trial manuel, hors grille, pas de Facebook ; GO de Romain le 17/12 (« tu les postes directement en trial reels »)",
+      "publishAt": "2026-12-17T01:33:00+01:00",
+      "status": "scheduled",
+      "facebook": false,
+      "instagram": {
+        "trial": "manual",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/af557d03d906d2410a0d7831b45a0723d5b15aea/posts/2026-12-17-trial-j14-variantes/j14-anim.mp4",
+        "caption": "Tu connais vraiment ton circuit ? Fais ce test, les yeux fermés.\n\nLance un chrono et fais ton tour dans ta tête : chaque freinage, chaque corde, chaque réaccélération. Loin de ton temps sur le simulateur ? Tu as des trous. Tout proche ? Tu es prêt.\n\nMets ton écart en commentaire, on va voir qui est le plus proche.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie",
+        "thumbOffset": 1000
+      }
+    },
+    {
       "id": "trial-race-night-A",
       "title": "TRIAL REEL A · Race Night 17/12, format maison « Tu freines où, là ? » (Imola, descente vers Rivazza) — trial manuel, hors grille, pas de Facebook (plan Trial Reels validé 14/12)",
       "publishAt": "2026-12-15T12:30:00+01:00",
