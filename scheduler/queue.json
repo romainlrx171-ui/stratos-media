@@ -1390,13 +1390,16 @@
       "id": "trial-court-j7",
       "title": "TRIAL REEL · J7 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; GO de Romain le 15/12",
       "publishAt": "2026-12-17T12:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J7-court.mp4",
         "caption": "Freine fort, tout de suite.\n\nBeaucoup de débutants montent doucement sur la pédale. Il faut faire l'inverse : repère ton point de frein, puis appuie au maximum très vite.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18102740006403302",
+      "permalink": "https://www.instagram.com/reel/DhDExtdPl-S/",
+      "publishedAt": "2026-12-17T11:30:46.517Z"
     },
     {
       "id": "trial-court-j13",
