@@ -1465,13 +1465,16 @@
       "id": "decl-ligne-te-ment",
       "title": "Reel « 2 endroits où la ligne te ment » (déclinaison du J9, v2 Imola) ; GO de Romain le 17/12 : « Ce soir 18 h »",
       "publishAt": "2026-12-17T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "caption": "La ligne de course te dit de freiner. Moi, presque pas.\n\nMagny-Cours, en F4, ligne de course activée. Deux endroits où elle passe au rouge alors que tu n'as presque pas besoin de freiner :\n\n1. Le Nürburgring : la ligne devient rouge, puis grise. Je garde le gaz à fond, à 195 km/h, et la voiture reste sur la piste.\n2. Imola : la ligne devient rouge. J'effleure le frein, de 195 à 184 km/h, et je suis déjà sur les gaz alors qu'elle est encore rouge.\n\nPourquoi : la ligne est faite pour le pilote moyen. Si tu la suis à la lettre, tu ne cherches jamais tes propres points de repère.\n\nÀ ta prochaine séance : repère ces endroits, freine un peu moins tour après tour. Si la voiture tient, garde. Si elle glisse, lève à peine.\n\nEnvoie ça à quelqu'un qui roule encore avec la ligne.\n\n#simracing #iracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/a9ab5771c7794b908c4af6ed99e1893935703177/posts/2026-12-17-ligne-te-ment/ligne-te-ment.mp4",
         "thumbOffset": 1000
-      }
+      },
+      "mediaId": "18215454652364917",
+      "permalink": "https://www.instagram.com/reel/DhDqikFsakZ/",
+      "publishedAt": "2026-12-17T17:00:42.700Z"
     },
     {
       "id": "trial-stage-13-romain-presente",
