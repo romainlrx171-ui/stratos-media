@@ -1501,13 +1501,16 @@
       "id": "trial-stage-11-bande-annonce",
       "title": "TRIAL REEL — Stage junior 28-29/12, Bande-annonce « Dans 24 heures, ils seront en course. » — trial manuel, hors grille, pas de Facebook ; GO de Romain le 17/12",
       "publishAt": "2026-12-18T14:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-18-trials-stage-junior/11-bande-annonce.mp4",
         "caption": "Lundi, ils découvrent la pédale de frein.\nMardi, ils s'alignent au départ.\n\nLe stage junior, c'est ça : un matin avec un coach, un matin en course, un classement et un diplôme à la fin.\n\nLundi 28 et mardi 29 décembre, de 10 h à 12 h, à Saint-Germain-en-Laye. 10-17 ans, dès 1,30 m. 79 € les deux séances. La voiture et les circuits restent une surprise.\n\nRéserve : lien en bio.\n\n#simracing #vacancesdenoel #stratosacademie"
-      }
+      },
+      "mediaId": "17995819047095776",
+      "permalink": "https://www.instagram.com/reel/DhF3XRjNoF3/",
+      "publishedAt": "2026-12-18T13:31:19.735Z"
     },
     {
       "id": "trial-stage-14-feux-de-depart",
