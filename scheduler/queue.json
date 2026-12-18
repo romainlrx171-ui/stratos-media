@@ -1420,13 +1420,16 @@
       "id": "trial-court-j8",
       "title": "TRIAL REEL · J8 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; GO de Romain le 15/12",
       "publishAt": "2026-12-18T12:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J8-court.mp4",
         "caption": "Plus tu tournes le volant, plus tu retires du frein.\n\nNe lâche pas la pédale d'un coup : redescends progressivement.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18003444615022092",
+      "permalink": "https://www.instagram.com/reel/DhFplixB2FW/",
+      "publishedAt": "2026-12-18T11:30:48.456Z"
     },
     {
       "id": "trial-court-j9",
