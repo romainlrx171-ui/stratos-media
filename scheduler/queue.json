@@ -1465,13 +1465,16 @@
       "id": "trial-court-j11",
       "title": "TRIAL REEL · J11 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; GO de Romain le 15/12",
       "publishAt": "2026-12-19T20:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J11-court.mp4",
         "caption": "Baisse les épaules et respire.\n\nCrispé sur le volant, tu ne sens plus ce que la voiture te dit. Profite des lignes droites pour te relâcher.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "17892192831625103",
+      "permalink": "https://www.instagram.com/reel/DhJFTCTBZJB/",
+      "publishedAt": "2026-12-19T19:30:40.719Z"
     },
     {
       "id": "decl-ligne-te-ment",
