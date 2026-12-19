@@ -1450,13 +1450,16 @@
       "id": "trial-court-j10",
       "title": "TRIAL REEL · J10 en version courte (~30 s) — trial manuel, hors grille, pas de Facebook ; GO de Romain le 15/12",
       "publishAt": "2026-12-19T12:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-16-trial-versions-courtes/J10-court.mp4",
         "caption": "Le temps se gagne souvent dans les virages qui paraissent les plus simples.\n\nUn kilomètre-heure gagné avant une longue ligne droite est très difficile à rattraper.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18126160561950879",
+      "permalink": "https://www.instagram.com/reel/DhIOXX5Bz_x/",
+      "publishedAt": "2026-12-19T11:30:43.150Z"
     },
     {
       "id": "trial-court-j11",
