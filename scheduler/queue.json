@@ -1597,13 +1597,16 @@
       "id": "trial-stage-12-vacances-en-6-secondes",
       "title": "TRIAL REEL — Stage junior 28-29/12, Promo rapide « Tes vacances en 6 secondes. » — trial manuel, hors grille, pas de Facebook ; GO de Romain le 17/12",
       "publishAt": "2026-12-19T18:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-18-trials-stage-junior/12-vacances-en-6-secondes.mp4",
         "caption": "Casque, volant, frein, virage. Départ, duel, classement, diplôme.\n\n6 secondes ici. 4 heures en vrai, sur deux matins.\n\nLundi 28 et mardi 29 décembre, de 10 h à 12 h : stage junior à Saint-Germain-en-Laye, 10-17 ans, 79 € les deux séances. Lien en bio.\n\n#vacances #simracing #stratosacademie"
-      }
+      },
+      "mediaId": "18128305405926073",
+      "permalink": "https://www.instagram.com/reel/DhI3kG3O5Gm/",
+      "publishedAt": "2026-12-19T17:30:45.810Z"
     }
   ]
 }
