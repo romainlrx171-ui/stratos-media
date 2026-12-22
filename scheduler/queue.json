@@ -1649,6 +1649,102 @@
         "thumbOffset": 700
       },
       "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j18",
+      "title": "Reel J18 Pilote en 100 jours « Tu as tes repères. Et maintenant ? » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
+      "publishAt": "2026-12-25T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "Tu as tes repères de freinage. Et maintenant ?\n\nJour 18 de Pilote en 100 jours : déplace-les. Fais d'abord quelques tours au même repère. Ensuite, un tour à la fois, essaye de freiner un peu plus tard ou un peu plus tôt, et compare.\n\nTu freines aux 100 mètres et tu ralentis trop ? Au tour d'après, freine 5 mètres plus loin.\n\nQuand tu as trouvé le bon point, choisis un nouveau repère pour y freiner à tous les tours.\n\nSur quel virage tu perds le plus de temps ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 19, tu crois freiner tard.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j18-progresser.mp4",
+        "thumbOffset": 700
+      },
+      "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j19",
+      "title": "Reel J19 Pilote en 100 jours « Tu crois freiner tard ? » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
+      "publishAt": "2026-12-26T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "Tu crois freiner tard ? Tu freines sûrement trop tôt.\n\nJour 19 de Pilote en 100 jours. Le signe qui ne trompe pas : tu arrives à la corde avec 0 % de frein et tu es déjà prêt à réaccélérer. Ton freinage est fini trop tôt.\n\nGarde du frein, de moins en moins, jusqu'à la corde : c'est le dégressif, et il charge tes pneus avant.\n\nPour trouver ta limite : pousse ton repère de 5 mètres à chaque tour. Le jour où tu rates la corde, reviens d'un cran.\n\nTu lâches le frein avant la corde ou à la corde ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 20, pourquoi tu ne progresses pas.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j19-freiner-tard.mp4",
+        "thumbOffset": 700
+      },
+      "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j20",
+      "title": "Reel J20 Pilote en 100 jours « Tu changes de circuit tous les jours ? » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
+      "publishAt": "2026-12-27T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "Tu changes de circuit et de voiture tous les jours ? Voilà pourquoi tu ne progresses pas.\n\nJour 20 de Pilote en 100 jours : choisis une voiture, un circuit, et reste dessus. Chaque voiture a son style de pilotage. Si tu changes tout le temps, tu passes ta vie à t'adapter et tu ne travailles jamais vraiment.\n\nUn circuit, une voiture, et tu apprends les bases.\n\nTu roules sur combien de circuits par semaine ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 21, pourquoi rester sur un seul circuit.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j20-changer-de-circuit.mp4",
+        "thumbOffset": 700
+      },
+      "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j21",
+      "title": "Reel J21 Pilote en 100 jours « Reste sur un circuit » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
+      "publishAt": "2026-12-28T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "Reste sur un circuit jusqu'à le connaître par cœur.\n\nJour 21 de Pilote en 100 jours. En changeant de circuit chaque semaine, tu deviens expert d'aucun circuit : tu les connais en surface.\n\nPrends le Nürburgring : du rapide, du lent, des enchaînements. Ce que tu y apprends te sert ensuite partout.\n\nEt quand tu as déjà tes repères, tu ne passes plus une heure à les chercher : tu travailles ton pilotage.\n\nC'est lequel, ton circuit ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 22, la voiture à choisir.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j21-un-seul-circuit.mp4",
+        "thumbOffset": 700
+      },
+      "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j22",
+      "title": "Reel J22 Pilote en 100 jours « La clé du pilotage ? Ta voiture » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
+      "publishAt": "2026-12-29T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "La clé pour progresser ? La voiture que tu choisis.\n\nJour 22 de Pilote en 100 jours. Les GT3 sont géniales, mais l'ABS et le traction control masquent tes erreurs. Tu freines trop fort, la voiture sous-vire un peu, et tu ne sais pas pourquoi tu perds du temps.\n\nUne MX5 ou une F4 a moins de puissance et pas d'assistance : chaque erreur se voit, et tu apprends.\n\nTu roules avec quoi en ce moment ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 23, les vibreurs.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j22-la-voiture.mp4",
+        "thumbOffset": 700
+      },
+      "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j23",
+      "title": "Reel J23 Pilote en 100 jours « Tu montes sur tous les vibreurs ? » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
+      "publishAt": "2026-12-30T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "Tu montes sur tous les vibreurs ? Tu perds du temps.\n\nJour 23 de Pilote en 100 jours. Un vibreur plat à l'intérieur peut t'aider à faire tourner la voiture. Une saucisse jaune la fait rebondir et te coûte plus qu'elle ne t'aide.\n\nComment savoir ? Teste. Si au bout de 3 ou 4 essais tu sens que c'est moins bien, évite-le.\n\nLe signe qui ne trompe pas : quand les 4 roues décollent, c'est que tu l'as mal pris.\n\nQuel vibreur te piège à chaque fois ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 24, une chose à la fois.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j23-vibreurs.mp4",
+        "thumbOffset": 700
+      },
+      "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j24",
+      "title": "Reel J24 Pilote en 100 jours « Tu essayes tout à chaque tour ? » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
+      "publishAt": "2026-12-31T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "Tu essayes plein de choses à chaque tour ? Tu ne sauras jamais ce qui marche.\n\nJour 24 de Pilote en 100 jours : change une chose à la fois, virage par virage. Refais le même virage en boucle jusqu'à ce qu'il soit bon, regarde ton delta, puis passe au suivant.\n\nMême les meilleurs pilotes ne peuvent pas tout changer sur chaque virage et savoir ce qui était mieux.\n\nTu travailles quel virage en ce moment ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 25, ouvre le volant.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j24-une-chose-a-la-fois.mp4",
+        "thumbOffset": 700
+      },
+      "facebook": false
+    },
+    {
+      "id": "pilote-100-jours-j25",
+      "title": "Reel J25 Pilote en 100 jours « Tu réaccélères trop tôt ? » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
+      "publishAt": "2027-01-01T18:00:00+01:00",
+      "status": "scheduled",
+      "instagram": {
+        "caption": "Tu réaccélères trop tôt, avec le volant encore braqué ? C'est ça qui te coûte du temps.\n\nJour 25 de Pilote en 100 jours : plus tu ouvres le volant, plus tu peux accélérer fort. Tant que tu ne commences pas à l'ouvrir, attends avant de reprendre les gaz.\n\nSinon l'avant se lève, tu perds du grip et la voiture s'ouvre. Tu ne peux pas accélérer à fond et tourner à fond.\n\nTu gagnes en régularité et tu fais moins de têtes-à-queue.\n\nEnvoie ça à quelqu'un qui réaccélère toujours trop tôt.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie",
+        "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j25-ouvre-le-volant.mp4",
+        "thumbOffset": 700
+      },
+      "facebook": false
     }
   ]
 }
