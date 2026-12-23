@@ -1947,13 +1947,16 @@
       "id": "trial50-t05-257-kmh",
       "title": "TRIAL REEL 5/50 « 257 km/h. Tu freines où ? » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-23T22:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t05-257-kmh.mp4",
         "caption": "257 km/h, et un mur de vibreurs qui arrive. Tu freines où ?\n\nMets pause au moment où tu freines. Plus tu es près de 0, plus tu freines comme Romain.\n\nTon temps en commentaire, premier essai seulement.\n\n#simracing #imola #stratosacademie"
-      }
+      },
+      "mediaId": "18002971784828654",
+      "permalink": "https://www.instagram.com/reel/DhTixgAhfcn/",
+      "publishedAt": "2026-12-23T21:00:41.940Z"
     },
     {
       "id": "trial50-t06-le-plus-rapide-de-la-bande",
