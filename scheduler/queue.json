@@ -1906,13 +1906,16 @@
       "id": "trial50-t02-dix-pour-cent-de-gaz",
       "title": "TRIAL REEL 2/50 « 10 % de gaz. Tête-à-queue. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-23T14:45:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t02-dix-pour-cent-de-gaz.mp4",
         "caption": "10 % d'accélérateur suffisent à faire partir l'arrière, si ton volant est encore très braqué.\n\nLe pneu fait déjà tout ce qu'il peut pour tourner. Attends d'avoir ouvert le volant, puis remets les gaz en douceur.\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "17893087956485437",
+      "permalink": "https://www.instagram.com/reel/DhSw_3ABBdW/",
+      "publishedAt": "2026-12-23T13:45:45.072Z"
     },
     {
       "id": "trial50-t04-il-a-deja-tout",
