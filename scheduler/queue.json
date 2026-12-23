@@ -1924,13 +1924,16 @@
       "id": "trial50-t04-il-a-deja-tout",
       "title": "TRIAL REEL 4/50 « Il a déjà tout ? » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-23T19:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t04-il-a-deja-tout.mp4",
         "caption": "Il a tout, sauf une heure au volant d'une GT3.\n\nCarte cadeau Stratos : reçue par email en une minute, valable 1 an, dès 49,50 € (moins de 18 ans et étudiants), 55 € pour un adulte. Simulateurs professionnels à Saint-Germain-en-Laye.\n\nOffre-la : lien en bio.\n\n#ideecadeau #noel #stratosacademie"
-      }
+      },
+      "mediaId": "17939616258142527",
+      "permalink": "https://www.instagram.com/reel/DhTRnLgIOHt/",
+      "publishedAt": "2026-12-23T18:30:38.131Z"
     },
     {
       "id": "trial50-t05-257-kmh",
