@@ -1630,13 +1630,16 @@
       "id": "pilote-100-jours-j16",
       "title": "Reel J16 Pilote en 100 jours « Tu passes tes rapports au hasard ? » (GO de Romain 22/12 : « Ils passes bien nos regles? Si oui poste les »)",
       "publishAt": "2026-12-23T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Tu passes tes rapports au hasard ? Regarde les LEDs de ton volant.\n\nJour 16 de Pilote en 100 jours : quand passer la vitesse. Va jusqu'au bout des LEDs, au moment où elles deviennent rouges ou se mettent à clignoter.\n\nTrop tôt, tu laisses quelques dixièmes dans la ligne droite.\nTrop tard, tu touches le rupteur et tu perds aussi du temps.\nEt en descente, trop de rapports d'un coup, c'est du survirage à la sortie.\n\nLe test à faire dans chaque nouvelle voiture : repère quelle LED s'allume juste avant le rupteur.\n\nTu roules avec quelle voiture en ce moment ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 17, on parle des repères de freinage.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/72672bae44dff940c05f7fa6695a4a929aeed6b5/posts/2026-12-22-pilote-100-jours-j15-j17/j16-rapports.mp4",
         "thumbOffset": 600
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18410707084204848",
+      "permalink": "https://www.instagram.com/reel/DhTHT6VhU3b/",
+      "publishedAt": "2026-12-23T17:00:59.671Z"
     },
     {
       "id": "pilote-100-jours-j17",
