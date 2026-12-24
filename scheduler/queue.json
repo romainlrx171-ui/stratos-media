@@ -1801,14 +1801,17 @@
       "id": "push-stage-2829-03",
       "title": "Story stage 28-29/12 « Il te manque un cadeau ? » — GO de Romain le 22/12",
       "publishAt": "2026-12-24T11:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "story": true,
         "caption": "[story push-stage-2829-03] Il te manque un cadeau ?",
         "imageUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-22-push-stage-28-29/C-story-24-dernier-cadeau.jpg",
         "imageUrls": []
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18083907815482211",
+      "permalink": "https://www.instagram.com/stories/stratos.academie/4059133205428169943",
+      "publishedAt": "2026-12-24T10:00:18.910Z"
     },
     {
       "id": "push-stage-2829-04",
