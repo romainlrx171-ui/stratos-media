@@ -2051,13 +2051,16 @@
       "id": "trial50-t11-mains-9h15",
       "title": "TRIAL REEL 11/50 « Mains à 9 h 15. Pas comme en ville. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-24T22:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t11-mains-9h15.mp4",
         "caption": "Sur la route, tu tiens ton volant comme tu veux. Sur simulateur, tes mains sont ton seul lien avec les pneus.\n\n9 h 15, à l'intérieur du volant, et souple. Si tu serres, tu ne sens plus rien.\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18133746049892796",
+      "permalink": "https://www.instagram.com/reel/DhWHp2JPRzv/",
+      "publishedAt": "2026-12-24T21:01:26.975Z"
     },
     {
       "id": "trial50-t12-quinze-reperes",
