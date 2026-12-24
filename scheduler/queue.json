@@ -2036,13 +2036,16 @@
       "id": "trial50-t10-cest-ce-soir",
       "title": "TRIAL REEL 10/50 « C'est ce soir. Et tu n'as rien. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-24T20:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t10-cest-ce-soir.mp4",
         "caption": "Respire. Il te reste une minute.\n\nLa carte cadeau Stratos arrive par email tout de suite. Tu l'imprimes ou tu la transfères, et il choisit sa date pendant 1 an.\n\n55 € seul, 90 € à deux, 120 € à trois. Simulateurs professionnels à Saint-Germain-en-Laye. Lien en bio.\n\n#24decembre #cadeaudederniereminute #stratosacademie"
-      }
+      },
+      "mediaId": "17956371096084104",
+      "permalink": "https://www.instagram.com/reel/DhV9R9Uh1Jl/",
+      "publishedAt": "2026-12-24T19:30:48.552Z"
     },
     {
       "id": "trial50-t11-mains-9h15",
