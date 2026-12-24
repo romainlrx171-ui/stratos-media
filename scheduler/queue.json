@@ -2003,13 +2003,16 @@
       "id": "trial50-t08-rapports-trop-tot",
       "title": "TRIAL REEL 8/50 « Tu passes tes rapports trop tôt. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-24T13:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t08-rapports-trop-tot.mp4",
         "caption": "Deux voitures, la même ligne droite. Celle qui passe ses rapports trop tôt perd quelques dixièmes sans avoir rien raté.\n\nVa au bout des LEDs : rouge ou clignotant, tu passes. Pas après, sinon tu touches le rupteur.\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18030148994947238",
+      "permalink": "https://www.instagram.com/reel/DhVNNRHJ-i8/",
+      "publishedAt": "2026-12-24T12:30:44.487Z"
     },
     {
       "id": "trial50-t09-031-sans-frein",
