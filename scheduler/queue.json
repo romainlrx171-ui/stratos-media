@@ -1645,13 +1645,16 @@
       "id": "pilote-100-jours-j17",
       "title": "Reel J17 Pilote en 100 jours « Tu freines au feeling ? » (GO de Romain 22/12 : « Ils passes bien nos regles? Si oui poste les »)",
       "publishAt": "2026-12-24T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Tu freines au feeling ? Alors tu freines à un endroit différent à chaque tour.\n\nJour 17 de Pilote en 100 jours : les repères de freinage. Choisis un point fixe pour chaque virage : un panneau, un arbre, une marque sur la piste. Quelque chose qui ne bouge pas.\n\n15 virages, 15 repères. Les panneaux 200, 150, 100 et 50 mètres sont là pour ça.\n\nQuand tu freines toujours au même endroit, tu peux enfin savoir ce qui marche et ce qui ne marche pas.\n\nC'est quoi ton repère le plus bizarre ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 18, on apprend à déplacer ces repères pour gagner du temps.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/4766ddf8cd7c9c03b9750184a8702de3a0e183e1/posts/2026-12-22-pilote-100-jours-j15-j17/j17-reperes.mp4",
         "thumbOffset": 700
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18124367801096487",
+      "permalink": "https://www.instagram.com/reel/DhVsGxsvS1V/",
+      "publishedAt": "2026-12-24T17:01:00.234Z"
     },
     {
       "id": "pilote-100-jours-j18",
