@@ -2018,13 +2018,16 @@
       "id": "trial50-t09-031-sans-frein",
       "title": "TRIAL REEL 9/50 « 0,31 s perdue sans toucher au frein. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-24T15:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t09-031-sans-frein.mp4",
         "caption": "Même virage, même voiture. Un élève et Romain. Aucun des deux ne freine, et pourtant 0,31 s les sépare.\n\nLa différence est dans le pied droit : l'élève coupe et remet tout, Romain dose.\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "17900518890428621",
+      "permalink": "https://www.instagram.com/reel/DhVa8K7BdnK/",
+      "publishedAt": "2026-12-24T14:30:45.655Z"
     },
     {
       "id": "trial50-t10-cest-ce-soir",
