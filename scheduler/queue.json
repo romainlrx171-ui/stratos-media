@@ -1962,13 +1962,16 @@
       "id": "trial50-t06-le-plus-rapide-de-la-bande",
       "title": "TRIAL REEL 6/50 « Le plus rapide de la bande ? » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-24T09:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t06-le-plus-rapide-de-la-bande.mp4",
         "caption": "Un cadeau, trois volants, et un seul qui aura le droit d'en parler jusqu'à l'été.\n\nCarte cadeau Duo 90 €, Trio 120 €. Reçue par email en une minute, même ce soir, valable 1 an. À Saint-Germain-en-Laye.\n\nLien en bio.\n\n#ideecadeau #entreamis #stratosacademie"
-      }
+      },
+      "mediaId": "17932418439441158",
+      "permalink": "https://www.instagram.com/reel/DhUxvfDzdyd/",
+      "publishedAt": "2026-12-24T08:30:43.636Z"
     },
     {
       "id": "trial50-t07-qui-est-le-plus-rapide",
