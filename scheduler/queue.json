@@ -1660,13 +1660,16 @@
       "id": "pilote-100-jours-j18",
       "title": "Reel J18 Pilote en 100 jours « Tu as tes repères. Et maintenant ? » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
       "publishAt": "2026-12-25T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Tu as tes repères de freinage. Et maintenant ?\n\nJour 18 de Pilote en 100 jours : déplace-les. Fais d'abord quelques tours au même repère. Ensuite, un tour à la fois, essaye de freiner un peu plus tard ou un peu plus tôt, et compare.\n\nTu freines aux 100 mètres et tu ralentis trop ? Au tour d'après, freine 5 mètres plus loin.\n\nQuand tu as trouvé le bon point, choisis un nouveau repère pour y freiner à tous les tours.\n\nSur quel virage tu perds le plus de temps ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 19, tu crois freiner tard.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j18-progresser.mp4",
         "thumbOffset": 700
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18103835396450860",
+      "permalink": "https://www.instagram.com/reel/DhYQ9Pfh5fp/",
+      "publishedAt": "2026-12-25T17:01:15.744Z"
     },
     {
       "id": "pilote-100-jours-j19",
