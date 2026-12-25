@@ -2104,13 +2104,16 @@
       "id": "trial50-t14-le-repas-est-fini",
       "title": "TRIAL REEL 14/50 « Le repas est fini. Et maintenant ? » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-25T14:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t14-le-repas-est-fini.mp4",
         "caption": "Personne ne veut refaire un jeu de société ?\n\nDemain, samedi 26 décembre, on rouvre à 10 h. Une heure sur simulateur professionnel : 55 € seul, 90 € à deux. Pas besoin de savoir piloter, on t'explique tout.\n\nÀ Saint-Germain-en-Laye, dès 10 ans et 1,30 m. Créneaux en ligne, lien en bio.\n\n#vacancesdenoel #yvelines #stratosacademie"
-      }
+      },
+      "mediaId": "18136649479753561",
+      "permalink": "https://www.instagram.com/reel/DhX43jXhxCt/",
+      "publishedAt": "2026-12-25T13:30:43.333Z"
     },
     {
       "id": "trial50-t15-tu-arrives-trop-large",
