@@ -2089,13 +2089,16 @@
       "id": "trial50-t13-a-douze",
       "title": "TRIAL REEL 13/50 « À 12, ça fait moins de 17 €. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-25T12:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t13-a-douze.mp4",
         "caption": "200 € les 2 heures, pour tout le groupe. À douze, ça fait moins de 17 € chacun.\n\nVous vous relayez au volant, et à la fin il n'y a qu'un gagnant. Cousins, collègues, voisins : dès 10 ans et 1,30 m.\n\nDes créneaux restent libres entre Noël et le 31 décembre, à Saint-Germain-en-Laye. Lien en bio.\n\n#noelenfamille #sortiedegroupe #stratosacademie"
-      }
+      },
+      "mediaId": "17925734079466294",
+      "permalink": "https://www.instagram.com/reel/DhXrIilMqWz/",
+      "publishedAt": "2026-12-25T11:30:42.315Z"
     },
     {
       "id": "trial50-t14-le-repas-est-fini",
