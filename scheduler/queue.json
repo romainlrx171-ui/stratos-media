@@ -2119,13 +2119,16 @@
       "id": "trial50-t15-tu-arrives-trop-large",
       "title": "TRIAL REEL 15/50 « Tu sors trop large ? Voilà pourquoi. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-25T16:15:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t15-tu-arrives-trop-large.mp4",
         "caption": "Tu sors large, et tu crois que tu vas trop vite. Le problème a commencé bien avant.\n\nTu as tourné trop tôt : il te reste trop de rotation à faire à la corde. Braque plus tard, et regarde la sortie.\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18049960922827229",
+      "permalink": "https://www.instagram.com/reel/DhYE4kfReeF/",
+      "publishedAt": "2026-12-25T15:15:47.436Z"
     },
     {
       "id": "trial50-t16-la-ligne-dit-freine",
