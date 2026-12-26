@@ -1675,13 +1675,16 @@
       "id": "pilote-100-jours-j19",
       "title": "Reel J19 Pilote en 100 jours « Tu crois freiner tard ? » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
       "publishAt": "2026-12-26T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Tu crois freiner tard ? Tu freines sûrement trop tôt.\n\nJour 19 de Pilote en 100 jours. Le signe qui ne trompe pas : tu arrives à la corde avec 0 % de frein et tu es déjà prêt à réaccélérer. Ton freinage est fini trop tôt.\n\nGarde du frein, de moins en moins, jusqu'à la corde : c'est le dégressif, et il charge tes pneus avant.\n\nPour trouver ta limite : pousse ton repère de 5 mètres à chaque tour. Le jour où tu rates la corde, reviens d'un cran.\n\nTu lâches le frein avant la corde ou à la corde ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 20, pourquoi tu ne progresses pas.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j19-freiner-tard.mp4",
         "thumbOffset": 700
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18016190325005704",
+      "permalink": "https://www.instagram.com/reel/Dha1xW_SK3-/",
+      "publishedAt": "2026-12-26T17:01:38.597Z"
     },
     {
       "id": "pilote-100-jours-j20",
