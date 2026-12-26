@@ -2175,13 +2175,16 @@
       "id": "trial50-t18-ca-passe-ou-ca-casse",
       "title": "TRIAL REEL 18/50 « Ça passe ou ça casse ? » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-26T11:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t18-ca-passe-ou-ca-casse.mp4",
         "caption": "Sous la pluie, la moindre erreur se paie. Ici, tu repars, et le coach te montre ce qui a coincé.\n\nStage junior, 10-17 ans (dès 1,30 m) : lundi 28 décembre tu apprends, mardi 29 tu cours. De 10 h à 12 h, à Saint-Germain-en-Laye, 79 € les deux séances. Lien en bio.\n\n#pluie #simracing #stratosacademie"
-      }
+      },
+      "mediaId": "17961518721318530",
+      "permalink": "https://www.instagram.com/reel/DhaJEImJ5p0/",
+      "publishedAt": "2026-12-26T10:30:42.007Z"
     },
     {
       "id": "trial50-t19-sur-la-grille",
