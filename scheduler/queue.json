@@ -2239,13 +2239,16 @@
       "id": "trial50-t21-trente-euros",
       "title": "TRIAL REEL 21/50 « 30 €. 30 minutes. Ce sourire-là. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-26T20:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t21-trente-euros.mp4",
         "caption": "Tu veux juste voir ce que ça fait ? Commence petit.\n\n30 minutes sur simulateur professionnel, en Ferrari GT3, à Monza. On t'explique tout avant, et on regarde tes tours après. 30 €, ou 27 € pour les moins de 18 ans et les étudiants.\n\nÀ Saint-Germain-en-Laye, dès 10 ans et 1,30 m. Lien en bio.\n\n#monza #premierefois #stratosacademie"
-      }
+      },
+      "mediaId": "18071862680620631",
+      "permalink": "https://www.instagram.com/reel/DhbG291JpdP/",
+      "publishedAt": "2026-12-26T19:30:43.445Z"
     },
     {
       "id": "trial50-t22-cinq-metres",
