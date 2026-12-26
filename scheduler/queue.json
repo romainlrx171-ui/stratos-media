@@ -2254,13 +2254,16 @@
       "id": "trial50-t22-cinq-metres",
       "title": "TRIAL REEL 22/50 « Freine 5 mètres plus loin. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-26T22:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t22-cinq-metres.mp4",
         "caption": "Pas 20 mètres. Pas 50. Cinq.\n\nTu freines au panneau 100 et tu ralentis trop ? Au tour suivant, décale de 5 mètres. Quand c'est bon, trouve un nouveau repère et n'y touche plus.\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18130123459909547",
+      "permalink": "https://www.instagram.com/reel/DhbRL80B9SU/",
+      "publishedAt": "2026-12-26T21:00:54.985Z"
     },
     {
       "id": "trial50-t23-a-trois",
