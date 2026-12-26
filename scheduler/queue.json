@@ -2221,13 +2221,16 @@
       "id": "trial50-t20-premiere-seance",
       "title": "TRIAL REEL 20/50 « Ta première séance, étape par étape. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-26T16:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t20-premiere-seance.mp4",
         "caption": "Tu n'as jamais piloté ? Voilà exactement ce qui se passe.\n\nOn t'explique, tu t'installes, tu roules, puis on regarde tes tours ensemble. C'est tout.\n\n55 € l'heure seul, 90 € à deux, ou 30 € pour découvrir en 30 minutes. À Saint-Germain-en-Laye, créneaux en ligne : lien en bio.\n\n#debutant #simracing #stratosacademie"
-      }
+      },
+      "mediaId": "18119876149842979",
+      "permalink": "https://www.instagram.com/reel/DharZYWTK_N/",
+      "publishedAt": "2026-12-26T15:30:46.613Z"
     },
     {
       "id": "trial50-t21-trente-euros",
