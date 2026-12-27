@@ -2284,13 +2284,16 @@
       "id": "trial50-t24-55-euros",
       "title": "TRIAL REEL 24/50 « 55 €. Une heure. C'est toi qui conduis. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-27T11:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t24-55-euros.mp4",
         "caption": "Pas de devis, pas de surprise : une heure de simulateur professionnel, 55 €. À deux, 90 €.\n\nVolant direct drive, frein à la force, ta voiture et ton circuit. Dès 10 ans et 1,30 m.\n\nOuvert aujourd'hui, puis les 29, 30 et 31 décembre, à Saint-Germain-en-Laye. Lien en bio.\n\n#simracing #yvelines #stratosacademie"
-      }
+      },
+      "mediaId": "17955863145360646",
+      "permalink": "https://www.instagram.com/reel/Dhct261hHqW/",
+      "publishedAt": "2026-12-27T10:30:32.543Z"
     },
     {
       "id": "trial50-t25-freines-trop-tot",
