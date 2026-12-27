@@ -2314,13 +2314,16 @@
       "id": "trial50-t26-six-heures-a-trois",
       "title": "TRIAL REEL 26/50 « 6 heures de course. À 3. 75 €. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-27T15:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t26-six-heures-a-trois.mp4",
         "caption": "75 € par pilote pour une course de 6 heures. Tu fais le calcul.\n\nLes 6 Heures de Daytona, en GT3, par équipages de 3 : qualifs, relais, règles strictes, analyse de tes données. Samedi 30 janvier, de 13 h à 20 h, à Saint-Germain-en-Laye. 12 places.\n\nLien en bio. (Images : Portimão.)\n\n#endurance #daytona #stratosacademie"
-      }
+      },
+      "mediaId": "18124759019081050",
+      "permalink": "https://www.instagram.com/reel/DhdJUwqzQD5/",
+      "publishedAt": "2026-12-27T14:30:44.378Z"
     },
     {
       "id": "trial50-t27-meme-un-pro-se-rate",
