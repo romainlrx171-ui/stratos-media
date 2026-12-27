@@ -2347,13 +2347,16 @@
       "id": "trial50-t28-regarde-mes-yeux",
       "title": "TRIAL REEL 28/50 « Regarde mes yeux, pas la piste. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-27T22:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t28-regarde-mes-yeux.mp4",
         "caption": "La ligne verte montre où Romain regarde. Jamais son capot : la sortie du virage, avant même d'y être.\n\nTes mains suivent tes yeux. Regarde plus loin, et la voiture ira plus loin.\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18111118142004106",
+      "permalink": "https://www.instagram.com/reel/Dhd19kUitNN/",
+      "publishedAt": "2026-12-27T21:00:51.679Z"
     },
     {
       "id": "trial50-t29-ta-premiere-course",
