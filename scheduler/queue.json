@@ -2377,13 +2377,16 @@
       "id": "trial50-t30-arrete-de-changer",
       "title": "TRIAL REEL 30/50 « Arrête de changer de circuit. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-28T11:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t30-arrete-de-changer.mp4",
         "caption": "Sept jours, sept circuits, sept voitures. Et tu repars de zéro à chaque fois.\n\nUne voiture, un circuit, une semaine. C'est moins drôle le premier soir, et beaucoup plus le septième.\n\nTu en changes combien de fois par semaine ?\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18125335568048109",
+      "permalink": "https://www.instagram.com/reel/DhfSrLBhyj7/",
+      "publishedAt": "2026-12-28T10:30:53.408Z"
     },
     {
       "id": "trial50-t31-tes-deux-potes",
