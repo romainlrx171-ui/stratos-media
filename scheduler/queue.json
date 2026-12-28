@@ -1705,13 +1705,16 @@
       "id": "pilote-100-jours-j21",
       "title": "Reel J21 Pilote en 100 jours « Reste sur un circuit » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
       "publishAt": "2026-12-28T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Reste sur un circuit jusqu'à le connaître par cœur.\n\nJour 21 de Pilote en 100 jours. En changeant de circuit chaque semaine, tu deviens expert d'aucun circuit : tu les connais en surface.\n\nPrends le Nürburgring : du rapide, du lent, des enchaînements. Ce que tu y apprends te sert ensuite partout.\n\nEt quand tu as déjà tes repères, tu ne passes plus une heure à les chercher : tu travailles ton pilotage.\n\nC'est lequel, ton circuit ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 22, la voiture à choisir.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j21-un-seul-circuit.mp4",
         "thumbOffset": 700
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18117312860299704",
+      "permalink": "https://www.instagram.com/reel/Dhf_SNIBsGO/",
+      "publishedAt": "2026-12-28T17:01:00.111Z"
     },
     {
       "id": "pilote-100-jours-j22",
