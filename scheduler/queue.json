@@ -2362,13 +2362,16 @@
       "id": "trial50-t29-ta-premiere-course",
       "title": "TRIAL REEL 29/50 « 10-17 ans : ta première course. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-28T09:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t29-ta-premiere-course.mp4",
         "caption": "Deux heures de course en relais, entre pilotes de 10 à 17 ans.\n\nLe Championnat Junior passe à Daytona, en GT3 : samedi 23 janvier, de 10 h à 13 h, à Saint-Germain-en-Laye. 45 € par pilote, 8 places, dès 1,30 m.\n\nLien en bio.\n\n#junior #simracing #stratosacademie"
-      }
+      },
+      "mediaId": "18492070975117466",
+      "permalink": "https://www.instagram.com/reel/DhfE6zuN_tO/",
+      "publishedAt": "2026-12-28T08:30:41.690Z"
     },
     {
       "id": "trial50-t30-arrete-de-changer",
