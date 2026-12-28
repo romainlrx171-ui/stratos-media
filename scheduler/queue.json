@@ -2407,13 +2407,16 @@
       "id": "trial50-t32-a-fond-et-braque",
       "title": "TRIAL REEL 32/50 « À fond et braqué ? Impossible. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-28T15:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t32-a-fond-et-braque.mp4",
         "caption": "Un pneu ne sait pas tout faire en même temps. 100 % de gaz et 100 % de volant, ça n'existe pas.\n\nReste au bord du cercle : tu ouvres le volant, tu ajoutes des gaz. Dès que tu en sors, plus rien ne va.\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18187600195426131",
+      "permalink": "https://www.instagram.com/reel/DhfuHiZv123/",
+      "publishedAt": "2026-12-28T14:30:42.232Z"
     },
     {
       "id": "trial50-t33-le-jour-un-metier",
