@@ -2500,13 +2500,16 @@
       "id": "trial50-t39-dernier-relais",
       "title": "TRIAL REEL 39/50 « Qui prend le dernier relais ? » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-29T20:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t39-dernier-relais.mp4",
         "caption": "Cinq heures de course derrière vous. Une seule à faire. Tu la prends, ou tu la laisses ?\n\nLes 6 Heures de Daytona, en GT3, par équipages de 3 : samedi 30 janvier, de 13 h à 20 h, à Saint-Germain-en-Laye. 75 € par pilote, 12 places.\n\nLien en bio. (Images : Portimão et le centre.)\n\n#endurance #relais #stratosacademie"
-      }
+      },
+      "mediaId": "18119860028144148",
+      "permalink": "https://www.instagram.com/reel/Dhi1P1OhcEx/",
+      "publishedAt": "2026-12-29T19:30:50.048Z"
     },
     {
       "id": "trial50-t40-un-dixieme-gagne",
