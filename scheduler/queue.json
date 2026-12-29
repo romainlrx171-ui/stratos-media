@@ -2482,13 +2482,16 @@
       "id": "trial50-t38-trois-heures-un-repas",
       "title": "TRIAL REEL 38/50 « 3 h de course. 1 repas. 55 €. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-29T15:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t38-trois-heures-un-repas.mp4",
         "caption": "Une soirée de course pour 55 €, repas compris.\n\nJeudi 14 janvier, de 18 h 30 à 22 h 30 : 3 heures à Daytona, en GT3, en relais, entre adultes passionnés. À Saint-Germain-en-Laye, 8 places.\n\nLien en bio.\n\n#soiree #racenight #stratosacademie"
-      }
+      },
+      "mediaId": "18075220214716346",
+      "permalink": "https://www.instagram.com/reel/DhiS6-EBgDg/",
+      "publishedAt": "2026-12-29T14:30:41.738Z"
     },
     {
       "id": "trial50-t39-dernier-relais",
