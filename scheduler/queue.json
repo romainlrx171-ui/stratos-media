@@ -2515,13 +2515,16 @@
       "id": "trial50-t40-un-dixieme-gagne",
       "title": "TRIAL REEL 40/50 « 1 dixième gagné. 4 de perdus. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-29T22:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t40-un-dixieme-gagne.mp4",
         "caption": "Tu gagnes un dixième au freinage, et tu en rends trois ou quatre à la sortie. Mauvais échange.\n\nFreine un peu plus tôt, calme-toi à l'entrée, et sors plus fort.\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "17974682702997348",
+      "permalink": "https://www.instagram.com/reel/Dhi_i9ys2SK/",
+      "publishedAt": "2026-12-29T21:00:43.708Z"
     },
     {
       "id": "trial50-t41-en-2026-je-pilote",
