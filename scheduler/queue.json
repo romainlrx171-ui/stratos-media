@@ -2542,13 +2542,16 @@
       "id": "trial50-t42-abs",
       "title": "TRIAL REEL 42/50 « L'ABS te rend moins bon. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-30T11:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t42-abs.mp4",
         "caption": "L'ABS ne t'apprend rien : il cache tes erreurs. Tu freines trop fort, la voiture glisse un peu, et tu ne sais pas pourquoi tu perds du temps.\n\nEn F4, sans assistance, chaque erreur se voit. C'est là que tu apprends.\n\nD'accord ou pas ?\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18110175689375465",
+      "permalink": "https://www.instagram.com/reel/DhkcPfZxA7u/",
+      "publishedAt": "2026-12-30T10:30:46.049Z"
     },
     {
       "id": "trial50-t43-ce-frein-est-dur",
