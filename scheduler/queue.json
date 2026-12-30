@@ -2587,13 +2587,16 @@
       "id": "trial50-t45-janvier-cest-daytona",
       "title": "TRIAL REEL 45/50 « Janvier, c'est Daytona. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-30T20:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t45-janvier-cest-daytona.mp4",
         "caption": "Le mois des courses d'endurance commence chez nous un jeudi soir.\n\nLes 3 Heures de Daytona, en GT3, en relais, repas inclus : 14 janvier, 18 h 30, à Saint-Germain-en-Laye. 55 € par pilote, 8 places.\n\nLien en bio. (Images : Portimão et le centre.)\n\n#daytona #gt3 #stratosacademie"
-      }
+      },
+      "mediaId": "17992902666093100",
+      "permalink": "https://www.instagram.com/reel/DhlaCwJItHA/",
+      "publishedAt": "2026-12-30T19:30:41.652Z"
     },
     {
       "id": "trial50-t46-dernier-jour",
