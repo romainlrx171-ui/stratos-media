@@ -2662,13 +2662,16 @@
       "id": "trial50-t51-ni-200-ni-150",
       "title": "TRIAL REEL 51/50 « Ni 200, ni 150. Tu freines où ? » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-30T22:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t51-ni-200-ni-150.mp4",
         "caption": "Le panneau 200 passe. Le 150 aussi. Romain n'a toujours pas freiné.\n\nVariante Alta, Imola, 209 km/h. Mets pause là où tu freines : plus ton temps est proche de 0, plus tu freines comme lui.\n\nTon chrono en commentaire, premier essai seulement.\n\n#simracing #imola #stratosacademie"
-      }
+      },
+      "mediaId": "18058073102807364",
+      "permalink": "https://www.instagram.com/reel/DhlkVt7P1A1/",
+      "publishedAt": "2026-12-30T21:00:42.157Z"
     }
   ]
 }
