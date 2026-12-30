@@ -2569,13 +2569,16 @@
       "id": "trial50-t44-ton-ado-joue-deja",
       "title": "TRIAL REEL 44/50 « Ton ado joue déjà ? Fais-le courir. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-30T15:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t44-ton-ado-joue-deja.mp4",
         "caption": "Il passe déjà ses soirées sur des jeux de course ? Donne-lui des adversaires en vrai.\n\nChampionnat Junior : deux heures de course en relais à Daytona, en GT3, entre jeunes de 10 à 17 ans (dès 1,30 m). Samedi 23 janvier, de 10 h à 13 h, à Saint-Germain-en-Laye. 45 €, 8 places.\n\nLien en bio.\n\n#parentsdados #simracing #stratosacademie"
-      }
+      },
+      "mediaId": "18143175088643492",
+      "permalink": "https://www.instagram.com/reel/Dhk3tZ_s4uW/",
+      "publishedAt": "2026-12-30T14:30:40.835Z"
     },
     {
       "id": "trial50-t45-janvier-cest-daytona",
