@@ -1735,13 +1735,16 @@
       "id": "pilote-100-jours-j23",
       "title": "Reel J23 Pilote en 100 jours « Tu montes sur tous les vibreurs ? » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
       "publishAt": "2026-12-30T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Tu montes sur tous les vibreurs ? Tu perds du temps.\n\nJour 23 de Pilote en 100 jours. Un vibreur plat à l'intérieur peut t'aider à faire tourner la voiture. Une saucisse jaune la fait rebondir et te coûte plus qu'elle ne t'aide.\n\nComment savoir ? Teste. Si au bout de 3 ou 4 essais tu sens que c'est moins bien, évite-le.\n\nLe signe qui ne trompe pas : quand les 4 roues décollent, c'est que tu l'as mal pris.\n\nQuel vibreur te piège à chaque fois ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 24, une chose à la fois.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j23-vibreurs.mp4",
         "thumbOffset": 700
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18136573991501909",
+      "permalink": "https://www.instagram.com/reel/DhlI74ooi_b/",
+      "publishedAt": "2026-12-30T17:01:32.260Z"
     },
     {
       "id": "pilote-100-jours-j24",
