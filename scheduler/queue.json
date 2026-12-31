@@ -2632,13 +2632,16 @@
       "id": "trial50-t48-tu-tiens-combien",
       "title": "TRIAL REEL 48/50 « Tu tiens combien de temps ? » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-31T13:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t48-tu-tiens-combien.mp4",
         "caption": "Au bout de vingt minutes, ta jambe te parle. Au bout d'une heure, elle crie.\n\nLes 6 Heures de Daytona, en GT3, à trois par voiture : samedi 30 janvier, de 13 h à 20 h, à Saint-Germain-en-Laye. 75 € par pilote, 12 places.\n\nLien en bio. (Images : Portimão et le centre.)\n\n#endurance #defi #stratosacademie"
-      }
+      },
+      "mediaId": "18114273395077021",
+      "permalink": "https://www.instagram.com/reel/DhnOxWjIz_l/",
+      "publishedAt": "2026-12-31T12:30:44.499Z"
     },
     {
       "id": "trial50-t49-45-euros-la-course",
