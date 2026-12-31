@@ -2665,13 +2665,16 @@
       "id": "trial50-t50-saucisse-jaune",
       "title": "TRIAL REEL 50/50 « La saucisse jaune te coûte du temps. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-31T20:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t50-saucisse-jaune.mp4",
         "caption": "Elle est jaune, elle est ronde, et elle fait décoller ta voiture.\n\nLe vibreur plat t'aide à tourner. La saucisse te fait rebondir. Si les quatre roues quittent le sol, tu as ta réponse.\n\nC'est laquelle, ta pire ennemie ?\n\nAbonne-toi : un conseil de pilotage par jour.\n\n#simracing #pilotage #stratosacademie"
-      }
+      },
+      "mediaId": "18088702760739997",
+      "permalink": "https://www.instagram.com/reel/Dhn-5vsO_RQ/",
+      "publishedAt": "2026-12-31T19:31:32.591Z"
     },
     {
       "id": "trial50-t51-ni-200-ni-150",
