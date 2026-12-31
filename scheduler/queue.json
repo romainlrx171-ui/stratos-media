@@ -2617,13 +2617,16 @@
       "id": "trial50-t47-huit-places",
       "title": "TRIAL REEL 47/50 « 8 places. Pas une de plus. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-31T11:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t47-huit-places.mp4",
         "caption": "Quatre simulateurs, deux pilotes par volant : ça fait huit. On ne peut pas pousser les murs.\n\nRace Night du jeudi 14 janvier : 3 heures à Daytona, en GT3, repas inclus, 55 €. De 18 h 30 à 22 h 30, à Saint-Germain-en-Laye.\n\nLien en bio.\n\n#racenight #simracing #stratosacademie"
-      }
+      },
+      "mediaId": "17904477852398524",
+      "permalink": "https://www.instagram.com/reel/DhnBCUrBFW2/",
+      "publishedAt": "2026-12-31T10:30:42.188Z"
     },
     {
       "id": "trial50-t48-tu-tiens-combien",
