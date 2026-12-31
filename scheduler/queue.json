@@ -1750,13 +1750,16 @@
       "id": "pilote-100-jours-j24",
       "title": "Reel J24 Pilote en 100 jours « Tu essayes tout à chaque tour ? » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
       "publishAt": "2026-12-31T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Tu essayes plein de choses à chaque tour ? Tu ne sauras jamais ce qui marche.\n\nJour 24 de Pilote en 100 jours : change une chose à la fois, virage par virage. Refais le même virage en boucle jusqu'à ce qu'il soit bon, regarde ton delta, puis passe au suivant.\n\nMême les meilleurs pilotes ne peuvent pas tout changer sur chaque virage et savoir ce qui était mieux.\n\nTu travailles quel virage en ce moment ? Dis-le en commentaire.\n\nAbonne-toi : demain, jour 25, ouvre le volant.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j24-une-chose-a-la-fois.mp4",
         "thumbOffset": 700
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18114549997948419",
+      "permalink": "https://www.instagram.com/reel/DhntrAlhHVZ/",
+      "publishedAt": "2026-12-31T17:01:03.658Z"
     },
     {
       "id": "pilote-100-jours-j25",
