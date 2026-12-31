@@ -2602,13 +2602,16 @@
       "id": "trial50-t46-dernier-jour",
       "title": "TRIAL REEL 46/50 « Dernier jour de 2026. Nous, on roule. » : trial manuel, hors grille, pas de Facebook",
       "publishAt": "2026-12-31T09:30:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "facebook": false,
       "instagram": {
         "trial": "manual",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/main/posts/2026-12-23-trials-50/t46-dernier-jour.mp4",
         "caption": "Le réveillon est à 20 h. Ça te laisse le temps.\n\nOn ouvre à midi : une heure de simulateur, 55 € seul, 90 € à deux, 120 € à trois. À Saint-Germain-en-Laye, dès 10 ans et 1,30 m.\n\nLes créneaux libres sont en ligne : lien en bio.\n\n#31decembre #yvelines #stratosacademie"
-      }
+      },
+      "mediaId": "18163148023519199",
+      "permalink": "https://www.instagram.com/reel/DhmzZdaxw2X/",
+      "publishedAt": "2026-12-31T08:31:30.955Z"
     },
     {
       "id": "trial50-t47-huit-places",
