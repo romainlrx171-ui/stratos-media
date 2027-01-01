@@ -1765,13 +1765,16 @@
       "id": "pilote-100-jours-j25",
       "title": "Reel J25 Pilote en 100 jours « Tu réaccélères trop tôt ? » (GO de Romain 22/12 : « prévois-les tous sur Instagram au jour nécessaire pour la suite de la série »)",
       "publishAt": "2027-01-01T18:00:00+01:00",
-      "status": "scheduled",
+      "status": "published",
       "instagram": {
         "caption": "Tu réaccélères trop tôt, avec le volant encore braqué ? C'est ça qui te coûte du temps.\n\nJour 25 de Pilote en 100 jours : plus tu ouvres le volant, plus tu peux accélérer fort. Tant que tu ne commences pas à l'ouvrir, attends avant de reprendre les gaz.\n\nSinon l'avant se lève, tu perds du grip et la voiture s'ouvre. Tu ne peux pas accélérer à fond et tourner à fond.\n\nTu gagnes en régularité et tu fais moins de têtes-à-queue.\n\nEnvoie ça à quelqu'un qui réaccélère toujours trop tôt.\n\nAbonne-toi pour la suite de Pilote en 100 jours.\n\n#simracing #pilotage #stratosacademie",
         "videoUrl": "https://raw.githubusercontent.com/romainlrx171-ui/stratos-media/2793ea1a70805fb930e82291f4995d0143b30078/posts/2026-12-22-pilote-100-jours-j18-j25/j25-ouvre-le-volant.mp4",
         "thumbOffset": 700
       },
-      "facebook": false
+      "facebook": false,
+      "mediaId": "18130238209705781",
+      "permalink": "https://www.instagram.com/reel/DhqSdzxRXxG/",
+      "publishedAt": "2027-01-01T17:00:59.775Z"
     },
     {
       "id": "push-stage-2829-01",
